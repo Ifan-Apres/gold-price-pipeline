@@ -51,19 +51,19 @@ jobs:
             cat reports/latest_summary.md >> "${GITHUB_STEP_SUMMARY}"
           fi
 
-      - name: Commit and push updated datasets & reports
+      - name: Commit and push updated datasets, summary, & HTML dashboard
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add -f data/gold_prices.parquet data/gold_prices.csv reports/
+          git add -f data/gold_prices.parquet data/gold_prices.csv reports/ reports/index.html
           if [ -z "$(git status --porcelain data/gold_prices.parquet data/gold_prices.csv reports/)" ]; then
             echo "No dataset or report changes to commit."
             exit 0
           fi
 
           DATE_WIB=$(TZ='Asia/Jakarta' date +%Y-%m-%d)
-          git commit -m "chore(data): daily gold prices & summary ${DATE_WIB}"
+          git commit -m "chore(data): daily gold prices, summary & dashboard ${DATE_WIB}"
           git push
 
       - name: Evaluate conditional scraper alerts

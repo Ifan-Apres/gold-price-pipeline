@@ -1,6 +1,6 @@
 {
   "price_date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T03:40:51Z",
+  "generated_at_utc": "2026-12-16T03:47:46Z",
   "total_daily_records": 268,
   "digital_gold_benchmark": {
     "highlights": {
@@ -780,7 +780,7 @@
       "status": "OK",
       "valid_count": 70,
       "quarantined_count": 0,
-      "latency_ms": 3639.48,
+      "latency_ms": 2791.17,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -790,7 +790,7 @@
       "status": "OK",
       "valid_count": 111,
       "quarantined_count": 0,
-      "latency_ms": 1511.98,
+      "latency_ms": 544.82,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -800,7 +800,7 @@
       "status": "OK",
       "valid_count": 20,
       "quarantined_count": 0,
-      "latency_ms": 785.69,
+      "latency_ms": 184.71,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -810,7 +810,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 983.91,
+      "latency_ms": 288.93,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -820,7 +820,7 @@
       "status": "OK",
       "valid_count": 44,
       "quarantined_count": 0,
-      "latency_ms": 3620.31,
+      "latency_ms": 2254.73,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -830,7 +830,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 749.22,
+      "latency_ms": 1218.09,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -840,7 +840,7 @@
       "status": "OK",
       "valid_count": 8,
       "quarantined_count": 0,
-      "latency_ms": 1251.49,
+      "latency_ms": 418.88,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -850,7 +850,7 @@
       "status": "OK",
       "valid_count": 13,
       "quarantined_count": 0,
-      "latency_ms": 2170.65,
+      "latency_ms": 914.9,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}

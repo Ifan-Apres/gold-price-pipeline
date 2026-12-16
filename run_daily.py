@@ -9,6 +9,7 @@ from src.core.logging_utils import get_logger
 from src.core.models import GoldPriceRecord, QuarantineRecord, ScrapeResult, ScrapeStatus
 from src.core.storage import StorageManager
 from src.core.validation import AnomalyGuard, ValidationEngine
+from src.reporting.dashboard import DashboardGenerator
 from src.reporting.summary import SummaryGenerator
 from src.sources.registry import SourceRegistry, build_default_registry
 
@@ -120,13 +121,20 @@ def execute_daily_pipeline(
         if has_any_valid or storage.load_all_records():
             storage.export_clean_datasets()
 
-    SummaryGenerator().generate(
+    summary = SummaryGenerator().generate(
         price_date=target_date,
         results=final_results,
         storage=storage,
         reports_dir=settings.reports_dir,
         write_files=not dry_run,
     )
+
+    if not dry_run:
+        DashboardGenerator().generate(
+            summary=summary,
+            parquet_path=settings.parquet_path,
+            output_path=settings.reports_dir / "index.html",
+        )
 
     logger.info(
         "Daily pipeline finished",
