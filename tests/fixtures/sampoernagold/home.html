@@ -1,0 +1,2157 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta http-equiv="x-ua-compatible" content="IE=edge">
+	<meta name="author" content="SampoernaGold">
+	<meta name="description" content="Emas Waris Sampoerna, Investasi Masa Depan">
+	<meta name="csrf-token" content="rZcLZsLTomvdFK7ZFQyS3tnLGI0vlUr5lmsSz9i3">
+
+    <link rel="apple-touch-icon" sizes="57x57" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-57x57.png?v=4">
+<link rel="apple-touch-icon" sizes="60x60" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-60x60.png?v=4">
+<link rel="apple-touch-icon" sizes="72x72" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-72x72.png?v=4">
+<link rel="apple-touch-icon" sizes="76x76" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-76x76.png?v=4">
+<link rel="apple-touch-icon" sizes="114x114" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-114x114.png?v=4">
+<link rel="apple-touch-icon" sizes="120x120" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-120x120.png?v=4">
+<link rel="apple-touch-icon" sizes="144x144" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-144x144.png?v=4">
+<link rel="apple-touch-icon" sizes="152x152" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-152x152.png?v=4">
+<link rel="apple-touch-icon" sizes="180x180" href="https://sampoernagold.com/assets/front-end/favicon/apple-icon-180x180.png?v=4">
+<link rel="icon" type="image/png" sizes="192x192"  href="https://sampoernagold.com/assets/front-end/favicon/android-icon-192x192.png?v=4">
+<link rel="icon" type="image/png" sizes="32x32" href="https://sampoernagold.com/assets/front-end/favicon/favicon-32x32.png?v=4">
+<link rel="icon" type="image/png" sizes="96x96" href="https://sampoernagold.com/assets/front-end/favicon/favicon-96x96.png?v=4">
+<link rel="icon" type="image/png" sizes="16x16" href="https://sampoernagold.com/assets/front-end/favicon/favicon-16x16.png?v=4">
+<link rel="manifest" href="https://sampoernagold.com/assets/front-end/favicon/manifest.json?v=5">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="https://sampoernagold.com/ms-icon-144x144.png?v=4">
+<meta name="theme-color" content="#ffffff">
+	
+			<!-- Google Tag Manager -->
+		<script>
+			(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+			new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-PQWQ58KB');
+		</script>
+		<!-- End Google Tag Manager -->
+
+		<!-- Google tag (gtag.js) -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-QWFHZS6PPC"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'G-QWFHZS6PPC');
+		</script>
+		<!-- End Google tag (gtag.js) -->
+	
+	<!-- Meta Pixel Code -->
+	<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+	n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+	if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+	n.queue=[];t=b.createElement(e);t.async=!0;
+	t.src=v;s=b.getElementsByTagName(e)[0];
+	s.parentNode.insertBefore(t,s)}(window, document,'script',
+	'https://connect.facebook.net/en_US/fbevents.js');
+	fbq('init', '1659542028047099');
+	fbq('track', 'PageView');
+
+	/* Meta Pixel Code */
+	document.addEventListener("DOMContentLoaded", function () {
+		document.querySelectorAll('.pixel-add-cart').forEach(function(el) {
+			el.addEventListener('click', function() {
+				var productName = this.dataset.productName;
+				var productId = this.dataset.productId;
+				var category = this.dataset.category;
+				var price = parseFloat(this.dataset.price) || 0;
+				var quantity = parseInt(this.dataset.quantity) || 1;
+
+				var eventData = {
+					content_name: productName,
+					content_ids: [productId],
+					content_type: 'product',
+					content_category: category,
+					value: price * quantity,
+					currency: 'IDR',
+					action_source: 'website'
+				};
+
+				console.log('pixel-add-to-cart', eventData);
+				fbq('track', 'AddToCart', eventData);
+			});
+		});
+
+		document.querySelectorAll('.pixel-checkout').forEach(function(el) {
+			el.addEventListener('click', function() {
+				var productName = this.dataset.productName;
+				var productId = this.dataset.productId;
+				var category = this.dataset.category;
+				var price = parseFloat(this.dataset.price) || 0;
+				var quantity = parseInt(this.dataset.quantity) || 1;
+
+				var eventData = {
+					content_name: productName,
+					content_ids: [productId],
+					content_type: 'product',
+					content_category: category,
+					value: price * quantity,
+					currency: 'IDR',
+					action_source: 'website'
+				};
+
+				console.log('pixel-initiate-checkout', eventData);
+				fbq('track', 'InitiateCheckout', eventData);
+			});
+		});
+
+		document.querySelectorAll('.pixel-payment-info').forEach(function(el) {
+			el.addEventListener('click', function() {
+				var paymentCode = this.dataset.paymentCode;
+				var paymentName = this.dataset.paymentName;
+				var eventData = {
+					content_name: paymentName,
+					content_ids: [paymentCode],
+					content_type: 'payment_method',
+				};
+
+				console.log('pixel-payment-info', eventData);
+				fbq('track', 'AddPaymentInfo', eventData);
+			});
+		});
+
+		document.querySelectorAll('.pixel-purchase').forEach(function(el) {
+			el.addEventListener('click', function() {
+				var productName = this.dataset.productName;
+				var productId = this.dataset.productId;
+				var category = this.dataset.category;
+				var paymentMethod = this.dataset.paymentMethod;
+				var shippingMethod = this.dataset.shippingMethod;
+				var value = parseFloat(this.dataset.value) || 0;
+
+				var eventData = {
+					content_name: productName,
+					content_ids: [productId],
+					content_type: 'product',
+					content_category: category,
+					value: value,
+					currency: 'IDR',
+					payment_method: paymentMethod,
+					shipping_method: shippingMethod,
+					action_source: 'website'
+				};
+
+				console.log('pixel-purchase', eventData);
+				fbq('track', 'Purchase', eventData);
+			});
+		});
+	});
+	/* End Meta Pixel Code */
+	</script>
+	<noscript><img height="1" width="1" style="display:none"
+	src="https://www.facebook.com/tr?id=1659542028047099&ev=PageView&noscript=1"
+	/></noscript>
+	<!-- End Meta Pixel Code -->
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="https://sampoernagold.com/assets/front-end/css/style.css?v=13">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="https://sampoernagold.com/assets/front-end/css/font-icons.css?v=2">
+
+	<!-- Plugins/Components CSS -->
+	<link rel="stylesheet" href="https://sampoernagold.com/assets/front-end/css/swiper.css?v=2">
+	<link rel="stylesheet" href="https://sampoernagold.com/assets/front-end/css/components/datepicker.css?v=2">
+	<link rel="stylesheet" href="https://sampoernagold.com/assets/front-end/css/components/timepicker.css?v=2">
+	<link rel="stylesheet" href="https://sampoernagold.com/assets/front-end/css/components/daterangepicker.css?v=2">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="https://sampoernagold.com/assets/front-end/css/custom.css?v=138">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<style>
+
+    lite-youtube {
+        background-color: #000;
+        position: relative;
+        display: block;
+        contain: content;
+        background-position: center center;
+        background-size: cover;
+        cursor: pointer;
+        max-width: 100%;
+    }
+
+    .main-video {
+        position: relative;
+        width: 100%;
+        height: 0;
+        padding-bottom: 56.25%;
+    }
+
+    .main-video lite-youtube {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    @media (min-width: 768px) {
+        .main-video {
+            padding-bottom: 65%;
+        }
+    }    
+    
+    .side-video {
+        position: relative;
+        width: 100%;
+        height: 0;
+        padding-bottom: 40%;
+    }
+
+    .side-video lite-youtube {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    @media (min-width: 768px) {
+        .side-video {
+            padding-bottom: 64.3%;
+        }
+    }    
+    
+    lite-youtube::before {
+        content: '';
+        display: block;
+        position: absolute;
+        top: 0;
+        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAADGCAYAAAAT+OqFAAAAdklEQVQoz42QQQ7AIAgEF/T/D+kbq/RWAlnQyyazA4aoAB4FsBSA/bFjuF1EOL7VbrIrBuusmrt4ZZORfb6ehbWdnRHEIiITaEUKa5EJqUakRSaEYBJSCY2dEstQY7AuxahwXFrvZmWl2rh4JZ07z9dLtesfNj5q0FU3A5ObbwAAAABJRU5ErkJggg==);
+        background-position: top;
+        background-repeat: repeat-x;
+        height: 60px;
+        padding-bottom: 50px;
+        width: 100%;
+        transition: all 0.2s cubic-bezier(0, 0, 0.2, 1);
+    }
+
+    lite-youtube > .lty-playbtn {
+        width: 68px;
+        height: 48px;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        top: 50%;
+        left: 50%;
+        z-index: 1;
+        background-color: #212121;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 68 48"><path fill="%23f00" fill-opacity="0.8" d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,.13,34,0,34,0S12.21,.13,6.9,1.55 C3.97,2.33,2.27,4.81,1.48,7.74C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74z"></path><path d="M 45,24 27,14 27,34" fill="%23fff"></path></svg>');
+        filter: grayscale(100%);
+        transition: filter .1s cubic-bezier(0, 0, 0.2, 1);
+        border: none;
+		border-radius: 13px;
+    }
+
+    lite-youtube:hover > .lty-playbtn {
+        filter: none;
+    }
+
+    lite-youtube:hover::before {
+        background-color: rgba(0,0,0,0.1);
+    }
+
+    lite-youtube > iframe {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        border: 0;
+    }
+</style>
+
+	<!-- Document Title
+	============================================= -->
+	<title>Sampoerna Gold Indonesia | Home</title>
+</head>
+
+<body class="stretched">
+			<!-- Google Tag Manager (noscript) -->
+		<noscript>
+			<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQWQ58KB"
+				height="0" width="0" style="display:none;visibility:hidden"></iframe>
+		</noscript>
+		<!-- End Google Tag Manager (noscript) -->
+	
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+        <!-- Header -->
+        <!-- Header
+============================================= -->
+
+
+<header id="header" class="header">
+    <div id="header-wrap">
+        <div class="container">
+            <div class="header-row">
+
+                <!-- Logo ============================================= -->
+                <div id="logo">
+                    <a href="https://sampoernagold.com">
+                        <img class="logo-default" 
+                        srcset="https://sampoernagold.com/assets/front-end/images/logo-waris.png, 
+                                https://sampoernagold.com/assets/front-end/images/logo@2x.png 2x" 
+                        src="https://sampoernagold.com/assets/front-end/images/logo-waris.png" 
+                        alt="Waris Logo">
+                    </a>
+                </div><!-- #logo end -->
+
+                <div class="header-misc">
+
+                    <!-- Top Cart ============================================= -->
+                   <div id="top-cart" class="header-misc-icon cart-icon-header top-icon d-sm-block">
+    <a class="w-100" href="https://sampoernagold.com/cart" id="top-cart-trigger"><img class="icon-w-30"
+            src="https://sampoernagold.com/assets/front-end/images/icon-chart.png" alt="Icon Heade"><span class="top-cart-number">0</span></a>
+    <div class="top-cart-content">
+        <div class="top-cart-title">
+            <h4>Pesanan Saya</h4>
+        </div>
+                <div class="top-cart-action">
+            <div class="text-subtotal pb-3 d-flex justify-content-between">
+                <span class="text-24">Subtotal</span>
+                <span class="top-checkout-price text-24" id="totalInfo">Rp 0</span>
+            </div>
+
+            <a href="https://sampoernagold.com/cart" class="button btn btn-red button-large button-rounded w-100">Lihat
+                Keranjang</a>
+
+        </div>
+    </div>
+</div><!-- #top-cart end -->
+
+
+                    <!-- Top Search ============================================= -->                   
+                                                                        <div class="header-misc-icon top-login">
+                                <a class="w-100" href="https://sampoernagold.com/login"><img class="icon-w-30" src="https://sampoernagold.com/assets/front-end/images/icon-login.png" alt="Icon Login"></a>
+                            </div>
+                                            
+                </div>
+
+                <div class="primary-menu-trigger">
+                    <button class="cnvs-hamburger" type="button" title="Open Mobile Menu">
+                        <span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+                    </button>
+                </div>
+
+                <!-- Primary Navigation ============================================= -->
+                <nav class="primary-menu">
+
+                    <ul class="menu-container">
+                        <li class="menu-item current">
+                            <a class="menu-link" href="https://sampoernagold.com">
+                                <div>Beranda</div>
+                            </a>
+                        </li>
+                                                    <li class="menu-item ">
+                                <a class="menu-link" href="https://sampoernagold.com/about-us">
+                                    <div>Tentang Kami</div>
+                                </a>
+                            </li>
+                                                <li class="menu-item ">
+                            <a class="menu-link" href="https://sampoernagold.com/product">
+                                <div>Produk</div>
+                            </a>
+                        </li>
+                                                    <li class="menu-item ">
+                                <a class="menu-link" href="https://sampoernagold.com/news">
+                                    <div>Berita & Artikel</div>
+                                </a>
+                            </li>
+                            <li class="menu-item ">
+                                <a class="menu-link" href="https://sampoernagold.com/contact-us">
+                                    <div>Hubungi Kami</div>
+                                </a>
+                            </li>    
+                                                <div class="menu-item-call">
+                            <button type="button" class="menu-call">
+                                Kunjungi Toko
+                                <span class="menu-arrow">
+                                    <i class="fa fa-chevron-down"></i>
+                                </span>
+                            </button>
+                        
+                            <div class="dropdown-menu">
+                                    <div class="dropdown-menu-content">
+
+                                    
+                                    <a href="https://sampoernagold.com/catalog_product">Semua Produk</a>
+                                                                            <a href="https://sampoernagold.com/catalog_product#emas-batangan">Emas Batangan</a>
+                                                                            <a href="https://sampoernagold.com/catalog_product#edisi-klasik">Edisi Klasik</a>
+                                                                            <a href="https://sampoernagold.com/catalog_product#koleksi-spesial">Koleksi Spesial</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </ul>
+                </nav><!-- #primary-menu end -->
+
+                <form class="top-search-form" action="search.html" method="get">
+                    <input type="text" name="q" class="form-control" value=""
+                        placeholder="Type &amp; Hit Enter.." autocomplete="off">
+                </form>
+
+            </div>
+        </div>
+    </div>
+    <div class="header-wrap-clone"></div>
+</header><!-- #header end -->
+		<div class="container">
+									<style>
+    .select2-container .select2-selection--single {
+        height: 25px!important;
+        margin-left: -9px !important;
+    }
+
+    .select2-container--default .select2-selection--single {
+        border-bottom: 1px solid #e4e0e0 !important;
+        border: 0px;
+    }
+
+    .st-add-cart .close {
+        position: absolute;
+        top: 10px;
+        right: 25px;
+        font-size: 25px;
+    }
+
+    .st-add-cart {
+        position: fixed;
+        width: auto;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: white;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        z-index: 9999;
+        box-shadow: 0px 0px 80px -20px rgba(0, 0, 0, 0.3);
+        -webkit-box-shadow: 0px 0px 80px -20px rgba(0, 0, 0, 0.3);
+        -moz-box-shadow: 0px 0px 80px -20px rgba(0, 0, 0, 0.3);
+    }
+
+    .st-add-cart .st-add-cart-body {
+        position: relative;
+        text-align: center;
+        padding: 50px 50px 50px 50px;
+    }
+
+    .st-add-cart-img {
+        top: -70px;
+        left: 30%;
+        padding: 30px 20px;
+        position: absolute;
+        border-radius: 50%;
+        display: inline-block;
+        height: 180px;
+        width: 180px;
+    }
+    .st-add-cart-img img {
+        width: 110px;
+    }
+
+    .st-alert-content {
+        width: 350px;
+    }
+
+    @media  screen and (max-width: 992px) {
+        .st-add-cart .st-add-cart-body {
+            width: 500px;
+        }
+        .st-alert-content {
+            width: auto;
+        }
+    }
+
+    @media  screen and (max-width: 768px) {
+        .st-add-cart h3 {
+            font-size: 20px;
+        }
+        .st-add-cart .sub {
+            font-size: 13px;
+        }
+        .st-add-cart .st-add-cart-body {
+            width: 350px;
+            padding: 100px 25px 25px 25px;
+        }
+        .st-add-cart-img {
+            top: -60px;
+            left: 33%;
+            padding: 30px 20px;
+            height: 130px;
+            width: 130px;
+        }
+        .st-add-cart-img img {
+            width: 70px;
+        }
+        .st-alert-content {
+            width: auto;
+        }
+    }
+
+    @media  screen and (max-width: 767px) {
+        .st-add-cart h3 {
+            font-size: 20px;
+        }
+        .st-add-cart .sub {
+            font-size: 13px;
+        }
+        .st-add-cart .st-add-cart-body {
+            width: 350px;
+            padding: 20px 25px 25px 25px;
+        }
+        .st-add-cart-img {
+            top: -60px;
+            left: 33%;
+            padding: 30px 20px;
+            height: 130px;
+            width: 130px;
+        }
+        .st-add-cart-img img {
+            width: 70px;
+        }
+        .st-alert-content {
+            width: auto;
+        }
+    }
+    .zoomIn {
+        -webkit-animation-name: zoomIn;
+        animation-name: zoomIn;
+        -webkit-animation-duration: 300ms;
+        animation-duration: 300ms;
+        -webkit-animation-fill-mode: both;
+        animation-fill-mode: both;
+    }
+    @-webkit-keyframes zoomIn {
+        0% {
+            opacity: 0;
+            -webkit-transform: scale3d(0.3, 0.3, 0.3);
+            transform: scale3d(0.3, 0.3, 0.3);
+        }
+        50% {
+            opacity: 1;
+        }
+    }
+    @keyframes  zoomIn {
+        0% {
+            opacity: 0;
+            -webkit-transform: scale3d(0.3, 0.3, 0.3);
+            transform: scale3d(0.3, 0.3, 0.3);
+        }
+        50% {
+            opacity: 1;
+        }
+    }
+</style>
+<div class="modal fade" id="alertCartModal" tabindex="-1" aria-labelledby="alertCartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="st-add-cart zoomIn">
+            <div class="st-add-cart-body">
+                <div class="close" id="close">
+                    <i class="fa fa-times"></i>
+                </div>
+                <div class="st-alert-content">
+                    <h3 class="info">Berhasil</h3>
+                    <div class="sub">Berhasil tambahkan produk ke keranjang</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="alertCartModal_Error" tabindex="-1" aria-labelledby="alertCartModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="st-add-cart zoomIn">
+            <div class="st-add-cart-body">
+                <div class="close" id="close">
+                    <i class="fa fa-times"></i>
+                </div>
+                <div class="st-alert-content">
+                    <h3 class="info">Gagal</h3>
+                    <div class="sub modal-error-reason"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>		</div>
+
+		<section>
+	<div class="hero-banner">
+		<div class="hero-slide bg-grey">
+			<div class="container">
+				<div class="row content-slide-area justify-content-center">
+					<div class="col-lg-8 col-12">
+						<div class="slider-caption">
+							<p class="d-none d-md-block text-left" data-animate="fadeInUp" data-delay="200">Emas WARIS Sampoerna</p>
+							<p class="d-block d-md-none text-center" data-animate="fadeInUp" data-delay="200">Emas WARIS Sampoerna</p>
+							<h2 data-animate="fadeInUp" class="text-color-red">Investasi Cerdas Untuk Masa Depan Emas</h2>
+						</div>
+					</div>
+					<div class="col-lg-4 col-12" style="overflow: hidden">
+						<div class="video-container">
+							<video autoplay muted loop>
+								<source src="https://sampoernagold.com/uploads/video/sampoerna-gold-3dvid-2.mp4" type="video/mp4">
+							</video>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide-bg" style="background-image: url('https://sampoernagold.com/assets/front-end/images/slide-bg.jpg'); background-position: center top;"></div>
+		</div>
+	</div>
+</section>
+
+<section id="content">
+    <div class="content-wrap pb-md-0 pt-0">
+        <style>
+    @media (min-width: 1600px) {
+        .ec-slide-item {
+            height: 660px;
+        }
+    }
+
+    @media (max-width: 1590px) {
+        .ec-slide-item {
+            height: 660px;
+        }
+    }
+
+    @media (max-width: 800px) {
+        .ec-slide-item {
+            height: 500px;
+            margin-top: 10px;
+        }
+    }
+
+    .ec-slide-item img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+        background: #ffff;
+        width: 45px;
+        height: 45px;
+        padding: 10px;
+        font-size: 20px;
+        border-radius: 100%;
+    }
+
+    .swiper-button-prev {
+        left: 50px!important;
+    }
+    .swiper-button-next {
+        right: 50px!important;
+    }
+
+    .swiper-button-prev i,
+    .swiper-button-next i {
+        color: #1c1c1c;
+        font-size: 25px;
+        font-weight: bolder;
+    }
+
+    .swiper-container:hover .swiper-button-prev,
+    .swiper-container:hover .swiper-button-next {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .swiper-button-next::after,
+    .swiper-button-prev::after {
+        display: none !important;
+        content: "" !important;
+    }
+</style>
+
+    <div class="sticky-header-next-sec ec-main-slider section p-0 mt-0">
+        <div class="ec-slider swiper-container main-slider-nav main-slider-dot">
+            <!-- Main slider -->
+            <div class="swiper-wrapper">
+                                    <a href="" class="ec-slide-item swiper-slide d-flex" style="overflow: hidden; width: 100%; height: auto;">
+                        <div class="align-self-center" style="width: 100%; height: auto;">
+                            <img class="main-image lazyload" src="https://sampoernagold.com/uploads/slides/Slide_Waris_2.png" alt="" style="width: 100%; height: auto; object-fit: cover;">
+                        </div>
+                    </a>
+                            </div>
+                    </div>
+    </div>
+
+
+        <div class="container" id="recomended-product">
+    <div class="heading-block">
+        <h2>Rekomendasi Produk Terlaris</h2>
+    </div>
+    <div class="row">
+                <div class="product col-lg-3 col-md-6 col-sm-12 col-12">
+            <div class="grid-inner">
+                <div class="product-image">
+                    <a href="#"><img src="https://sampoernagold.com/uploads/product/3_20250611115628.thumb.jpg" alt=".."></a>
+                    <a href="#"><img src="https://sampoernagold.com/uploads/product/3_20250611115628.thumb.jpg" alt=".."></a>
+                                                            <div class="bg-overlay">
+                        <div class="bg-overlay-content d-flex align-items-center" data-hover-animate="fadeIn" data-hover-speed="400">
+                            <div class="vertical-center text-center">
+                                    <input type="hidden" name="product_id" value="3">
+                                    <input type="hidden" name="quantity" value="1">
+                                    <a>
+                                        <button  type="button" class="btn btn-white w-80 btn-add-cart pixel-add-cart"
+                                            style="margin-bottom: 0.5em"
+                                            data-product-id="3" data-product-name="WARIS Sampoerna 1 Gr" data-category="Edisi Klasik" data-price="2401000.0000" data-quantity="1">
+                                            <div class="click-cart"><i class="fa fa-cart-plus"></i> Keranjang</div>
+                                        </button>
+                                    </a>
+                                    <a href="https://sampoernagold.com/product-detail/waris-sampoerna-1-gr" class="btn btn-white w-80" title="Quick View">
+                                        <div class="click-see">Lihat Detail Produk</div>
+                                    </a>
+                            </div>
+                        </div>
+                        <div class="bg-overlay-bg bg-transparent"></div>
+                    </div>
+                </div>
+                <div class="product-desc">
+                    <div class="product-title">
+                        <h3 class="text-ellipsis">
+                            <a href="https://sampoernagold.com/product-detail/waris-sampoerna-1-gr">WARIS Sampoerna 1 Gr</a>
+                        </h3>
+                    </div>
+                    <span>Tersedia | Terjual 8,3RB+</span>
+                    <div class="product-price">
+
+                        
+                        <br/>
+
+                        <ins>Rp 2.401.000</ins>
+
+                        
+                                                
+                    </div>
+
+                </div>
+            </div>
+        </div>
+                <div class="product col-lg-3 col-md-6 col-sm-12 col-12">
+            <div class="grid-inner">
+                <div class="product-image">
+                    <a href="#"><img src="https://sampoernagold.com/uploads/product/17_20250611115853.thumb.jpg" alt=".."></a>
+                    <a href="#"><img src="https://sampoernagold.com/uploads/product/17_20250611115853.thumb.jpg" alt=".."></a>
+                                                            <div class="bg-overlay">
+                        <div class="bg-overlay-content d-flex align-items-center" data-hover-animate="fadeIn" data-hover-speed="400">
+                            <div class="vertical-center text-center">
+                                    <input type="hidden" name="product_id" value="17">
+                                    <input type="hidden" name="quantity" value="1">
+                                    <a>
+                                        <button  type="button" class="btn btn-white w-80 btn-add-cart pixel-add-cart"
+                                            style="margin-bottom: 0.5em"
+                                            data-product-id="17" data-product-name="WARIS Sampoerna 2 Gr" data-category="Edisi Klasik" data-price="4768000.0000" data-quantity="1">
+                                            <div class="click-cart"><i class="fa fa-cart-plus"></i> Keranjang</div>
+                                        </button>
+                                    </a>
+                                    <a href="https://sampoernagold.com/product-detail/waris-sampoerna-2-gr" class="btn btn-white w-80" title="Quick View">
+                                        <div class="click-see">Lihat Detail Produk</div>
+                                    </a>
+                            </div>
+                        </div>
+                        <div class="bg-overlay-bg bg-transparent"></div>
+                    </div>
+                </div>
+                <div class="product-desc">
+                    <div class="product-title">
+                        <h3 class="text-ellipsis">
+                            <a href="https://sampoernagold.com/product-detail/waris-sampoerna-2-gr">WARIS Sampoerna 2 Gr</a>
+                        </h3>
+                    </div>
+                    <span>Tersedia | Terjual 4,8RB+</span>
+                    <div class="product-price">
+
+                        
+                        <br/>
+
+                        <ins>Rp 4.768.000</ins>
+
+                        
+                                                
+                    </div>
+
+                </div>
+            </div>
+        </div>
+                <div class="product col-lg-3 col-md-6 col-sm-12 col-12">
+            <div class="grid-inner">
+                <div class="product-image">
+                    <a href="#"><img src="https://sampoernagold.com/uploads/product/1_20250611115437.thumb.jpg" alt=".."></a>
+                    <a href="#"><img src="https://sampoernagold.com/uploads/product/1_20250611115437.thumb.jpg" alt=".."></a>
+                                                            <div class="bg-overlay">
+                        <div class="bg-overlay-content d-flex align-items-center" data-hover-animate="fadeIn" data-hover-speed="400">
+                            <div class="vertical-center text-center">
+                                    <input type="hidden" name="product_id" value="1">
+                                    <input type="hidden" name="quantity" value="1">
+                                    <a>
+                                        <button  type="button" class="btn btn-white w-80 btn-add-cart pixel-add-cart"
+                                            style="margin-bottom: 0.5em"
+                                            data-product-id="1" data-product-name="WARIS Sampoerna 0,5 Gr" data-category="Edisi Klasik" data-price="1250000.0000" data-quantity="1">
+                                            <div class="click-cart"><i class="fa fa-cart-plus"></i> Keranjang</div>
+                                        </button>
+                                    </a>
+                                    <a href="https://sampoernagold.com/product-detail/waris-sampoerna-05-gr" class="btn btn-white w-80" title="Quick View">
+                                        <div class="click-see">Lihat Detail Produk</div>
+                                    </a>
+                            </div>
+                        </div>
+                        <div class="bg-overlay-bg bg-transparent"></div>
+                    </div>
+                </div>
+                <div class="product-desc">
+                    <div class="product-title">
+                        <h3 class="text-ellipsis">
+                            <a href="https://sampoernagold.com/product-detail/waris-sampoerna-05-gr">WARIS Sampoerna 0,5 Gr</a>
+                        </h3>
+                    </div>
+                    <span>Tersedia | Terjual 4,7RB+</span>
+                    <div class="product-price">
+
+                        
+                        <br/>
+
+                        <ins>Rp 1.250.000</ins>
+
+                        
+                                                
+                    </div>
+
+                </div>
+            </div>
+        </div>
+            </div>
+</div>
+
+        <div class="section mt-6 mb-0 bg-grey">
+    <div class="container">
+        <div class="heading-block text-center">
+            <h2>Mengapa Pilih Emas WARIS Sampoerna ?</h2>
+           
+        </div>
+
+        <div class="row col-mb-50 pt-5">
+                        <div class="col-sm-6 col-lg-3 col-6">
+                <div class="feature-box why-box-left fbox-light fbox-effect border-bottom-0">
+                    <div class="fbox-icon">
+                        <img src="https://sampoernagold.com/uploads/setting/icon_20241018101629.png " alt="Icon List">
+                    </div>
+                    <div class="fbox-content pt-3">
+                        <p><b>Liquiditas terjamin</b> 
+                            <br/>
+                        Dukungan Sampoerna Group yang telah beroperasi lebih dari 100 tahun di Indonesia menjadikan likuiditas yang sangat aman dan terjamin.</p>
+                    </div>
+                </div>
+            </div>            
+                        <div class="col-sm-6 col-lg-3 col-6">
+                <div class="feature-box why-box-left fbox-light fbox-effect border-bottom-0">
+                    <div class="fbox-icon">
+                        <img src="https://sampoernagold.com/uploads/setting/icon_20241018101653.png " alt="Icon List">
+                    </div>
+                    <div class="fbox-content pt-3">
+                        <p><b>Kadar Emas 999.9</b> 
+                            <br/>
+                        Emas WARIS Sampoerna dijamin keasliannya. Emas WARIS Sampoerna memiliki kadar kemurnian emas tertinggi yakni 999.9.</p>
+                    </div>
+                </div>
+            </div>            
+                        <div class="col-sm-6 col-lg-3 col-6">
+                <div class="feature-box why-box-left fbox-light fbox-effect border-bottom-0">
+                    <div class="fbox-icon">
+                        <img src="https://sampoernagold.com/uploads/setting/icon_20241018101723.png " alt="Icon List">
+                    </div>
+                    <div class="fbox-content pt-3">
+                        <p><b>Mudah Dicek Keasliannya</b> 
+                            <br/>
+                        Dilengkapi dengan QR code yang dapat dipindai untuk mengecek keasliannya.</p>
+                    </div>
+                </div>
+            </div>            
+                        <div class="col-sm-6 col-lg-3 col-6">
+                <div class="feature-box why-box-left fbox-light fbox-effect border-bottom-0">
+                    <div class="fbox-icon">
+                        <img src="https://sampoernagold.com/uploads/setting/icon_20241018101746.png " alt="Icon List">
+                    </div>
+                    <div class="fbox-content pt-3">
+                        <p><b>Desain Artistik</b> 
+                            <br/>
+                        Emas WARIS Sampoerna hadir dengan desain yang artistik sehingga cocok dijadikan barang koleksi.</p>
+                    </div>
+                </div>
+            </div>            
+                                
+        </div>
+    </div>
+</div>
+        <style>
+.btn-group-custom {
+    display: flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+    padding: 0;
+    margin-bottom: 10px;
+    scrollbar-width: thin;
+    width: 100%;
+}
+
+.btn-group-custom::-webkit-scrollbar-thumb {
+    background: #B72731;
+    border-radius: 10px;
+}
+
+.btn-group-custom span {
+    margin-right: 8px;
+    color: #333;
+    font-size: 13px;
+    cursor: pointer;
+    display: inline-block;
+    white-space: nowrap;
+    padding: 5px 0px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+
+.container-custome {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#containerGrafik {
+    width: 100%;
+    height: 100%;
+    min-height: 250px!important;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+    .container-custome {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+
+@media (min-width: 1024px) and (max-width: 1366px) and (orientation: portrait) { 
+    .container-custome {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+
+@media (min-width: 1024px) and (max-width: 1366px) and (orientation: landscape) { 
+
+    .container-custome {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+
+@media  screen and (min-width: 768px) and (max-width: 900px) and (orientation: portrait) {
+
+    .container-custome {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+
+@media  screen and (min-width: 900px) and (max-width: 1024px) and (orientation: landscape) {
+
+    .container-custome {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media  screen and (min-width: 1400px) and (max-width: 1480px) {
+    .container-custome {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+.kurs-gold-area {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.kurs-gold-area > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.tradingview-widget-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#containerGrafik {
+    flex: 1;
+    height: auto !important;
+    min-height: 100%;
+}
+
+.table-emas {
+    flex: 1;
+    height: auto;
+    min-height: 100%;
+    overflow-y: auto;
+}
+
+</style>
+<div class="bg-gradient-grey">
+    <div class="container">
+
+        <div class="heading-block text-center">
+            <h3 class="text-color-red text-h-red">Harga Emas Hari Ini</h3>
+            <span class="small-text">Terakhir Diperbarui: <b>16 Desember 2026</b> <i class="far fa-clock"></i> <b>08:44:43</b></span>
+        </div>
+
+        <div class="kurs-gold-area row">
+            <div class="col-xl-7 col-lg-6 col-md-6 col-sm-12 col-12">
+                <div class="btn-group-custom">                        
+                    <span class="chart-filter" data-interval="1d" >1D</span>
+                    <span class="chart-filter" data-interval="5d" >5D</span>
+                    <span class="chart-filter" data-interval="1m" >1Bln</span>
+                    <span class="chart-filter" data-interval="3m" >3Bln</span>
+                    <span class="chart-filter" data-interval="6m" >6Bln</span>
+                    <span class="chart-filter" data-interval="ytd" >YTD</span>
+                    <span class="chart-filter" data-interval="1y" >1Th</span>
+                    <span class="chart-filter" data-interval="5y" >5Th</span>
+                    <span class="chart-filter" data-interval="all" >Seluruhnya</span>
+                    <span class="chart-filter" data-interval="custom" >
+                        <i class="fa fa-calendar-alt"></i>
+                    </span>
+                </div>
+                <div class="tradingview-widget-container pt-3">
+                    <div
+                        id="containerGrafik"
+                        style="width: 100%; height: 100%">
+                    </div>                    
+                </div>
+                <div class="content">
+                    <span><b>Disclaimer:</b> Harga emas dapat berubah sewaktu-waktu.</span>
+                </div>
+            </div>
+            <div class="col-xl-5 col-lg-6 col-md-6 col-12">
+                  <table class="table-emas">
+                    <tr class="table-text">
+                      <th class="text-left">Emas (gr)</th>
+                      <th class="text-center">Harga Jual (Rp)</th>
+                      <th class="text-center">Harga Buyback (Rp)</th>
+                    </tr>                  
+                       
+                       
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">0,5</td>
+                      <td class="text-center">Rp 1.250.000</td>
+                      <td class="text-center">Rp 1.153.000</td>
+                    </tr> 
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">1</td>
+                      <td class="text-center">Rp 2.401.000</td>
+                      <td class="text-center">Rp 2.306.000</td>
+                    </tr> 
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">2</td>
+                      <td class="text-center">Rp 4.768.000</td>
+                      <td class="text-center">Rp 4.612.000</td>
+                    </tr> 
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">5</td>
+                      <td class="text-center">Rp 11.857.000</td>
+                      <td class="text-center">Rp 11.530.000</td>
+                    </tr> 
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">10</td>
+                      <td class="text-center">Rp 23.684.000</td>
+                      <td class="text-center">Rp 23.060.000</td>
+                    </tr> 
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">25</td>
+                      <td class="text-center">Rp 59.175.000</td>
+                      <td class="text-center">Rp 57.650.000</td>
+                    </tr> 
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">50</td>
+                      <td class="text-center">Rp 118.307.000</td>
+                      <td class="text-center">Rp 115.300.000</td>
+                    </tr> 
+                       
+                                 
+                    <tr class="table-text">
+                      <td class="text-left weight-td">100</td>
+                      <td class="text-center">Rp 236.584.000</td>
+                      <td class="text-center">Rp 230.600.000</td>
+                    </tr> 
+                                       
+                  </table>
+            </div>
+            
+        </div>
+        <div class="row price-kurs-bottom pt-5 d-flex justify-content-center">
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="card-jual">
+                    <p>Harga Jual</p>
+                    <h4>2.401.000</h4>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="card-jual">
+                    <p>Harga Buyback</p>
+                    <h4>2.306.000</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+        
+
+		        	<div class="section-yt bg-grey-light">
+    <div class="container">
+        <div class="heading-block mb-0">
+            <h2 class="pb-3">Ikuti Emas WARIS di Youtube!</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-xl-8 align-items-stretch">
+                <div class="banner-yt">
+                    <div class="main-video">
+                        <lite-youtube                             
+                            class="w-100"
+                        >                  
+                        <button type="button" class="lty-playbtn"></button>          
+                        </lite-youtube>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-4">
+                <div class="row g-4">
+                                        <div class="col-sm-6 col-xl-12">
+                        <div class="banner-yt-right">
+                            <div class="side-video">
+                                <lite-youtube 
+                                    videoid="9mMmGzjyF2A"
+                                    style="background-image: url('https://i.ytimg.com/vi/9mMmGzjyF2A/maxresdefault.jpg');"
+                                    class="w-100"
+                                >                                    
+                                </lite-youtube>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="col-sm-6 col-xl-12">
+                        <div class="banner-yt-right">
+                            <div class="side-video">
+                                <lite-youtube 
+                                    videoid="bqxmTq-cid4"
+                                    style="background-image: url('https://i.ytimg.com/vi/bqxmTq-cid4/maxresdefault.jpg');"
+                                    class="w-100"
+                                >                                    
+                                </lite-youtube>
+                            </div>
+                        </div>
+                    </div>
+                                        
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+		
+		        	<div class="section bg-grey mb-0 pt-0 mt-0">
+    <div class="container pt-6">
+        <div class="row pb-5">
+            <div class="col-lg-6 col-md-12 col-12">
+                <div class="heading-block mb-0">
+                    <h2 class="text-color-red">Berita & Artikel</h2>
+                    <div class="text-desc">
+                        <p class="mb-0">Informasi terbaru seputar Emas WARIS Sampoerna.</p>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12 col-12 d-lg-flex align-items-end justify-content-end">
+                <div class="btn-right">
+                    <a href="https://sampoernagold.com/news" class="btn btn-link fw-medium"><div class="button-inner"><span>Lihat Semuanya <i class="bi-arrow-right"></i></span></div></a>
+                </div>
+            </div>
+        </div>
+        
+        <div id="posts" class="post-grid row gutter-30">
+                            <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+                    <a href="https://sampoernagold.com/news/pt-sampoerna-gold-indonesia-rayakan-idul-adha-1447-h-bersama-masyarakat-dan-anak-yatim" class="w-100 text-decoration-none text-dark">
+                        <div class="card h-100">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://sampoernagold.com/uploads/setting/img_filename_20260630163931.jpeg" alt="Image News" class="img-fluid object-fit-cover">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-ellipsis flex-grow-1">
+                                    PT. Sampoerna Gold Indonesia Rayakan Idul Adha 1447 H Bersama Masyarakat dan Anak Yatim
+                                </h5>
+                                <p class="card-text mt-auto">
+                                    <small class="text-muted">30 Juni 2026</small>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+                    <a href="https://sampoernagold.com/news/pt-sampoerna-gold-indonesia-rayakan-idul-adha-bersama-masyarakat-dan-anak-yatim" class="w-100 text-decoration-none text-dark">
+                        <div class="card h-100">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://sampoernagold.com/uploads/setting/img_filename_20250612112322.jpeg" alt="Image News" class="img-fluid object-fit-cover">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-ellipsis flex-grow-1">
+                                    PT. Sampoerna Gold Indonesia Rayakan Idul Adha Bersama Masyarakat dan Anak Yatim
+                                </h5>
+                                <p class="card-text mt-auto">
+                                    <small class="text-muted">12 Juni 2025</small>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+                    <a href="https://sampoernagold.com/news/mengenal-dollar-cost-averaging-metode-investasi-anti-overthinking" class="w-100 text-decoration-none text-dark">
+                        <div class="card h-100">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://sampoernagold.com/uploads/setting/img_filename_20250527221605.jpg" alt="Image News" class="img-fluid object-fit-cover">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-ellipsis flex-grow-1">
+                                    Mengenal Dollar Cost Averaging, Metode Investasi Anti Overthinking!
+                                </h5>
+                                <p class="card-text mt-auto">
+                                    <small class="text-muted">27 Mei 2025</small>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-lg-3 col-md-6 col-sm-12 d-flex">
+                    <a href="https://sampoernagold.com/news/apa-itu-perang-dagang-yang-bikin-harga-emas-terbang" class="w-100 text-decoration-none text-dark">
+                        <div class="card h-100">
+                            <div class="ratio ratio-4x3">
+                                <img src="https://sampoernagold.com/uploads/setting/img_filename_20250527220054.jpg" alt="Image News" class="img-fluid object-fit-cover">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title text-ellipsis flex-grow-1">
+                                    Apa itu Perang Dagang yang Bikin Harga Emas Terbang?  
+                                </h5>
+                                <p class="card-text mt-auto">
+                                    <small class="text-muted">27 Mei 2025</small>
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                    </div>
+    </div>
+</div>		    </div>
+</section>
+
+
+		        	<footer id="footer" class="dark">
+	<div class="container">
+
+		<div class="footer-widgets-wrap pb-md-0">
+			<div class="row col-mb-50">
+				<div class="col-lg-6 col-md-6 col-12">
+					<div class="widget widget_links">
+
+						<h4>
+							Hubungi Kami<br>
+							PT. SAMPOERNA GOLD INDONESIA
+						</h4>
+
+						<div class="info-contact">
+							<div class="address d-flex">
+								<div class="info-icon">
+									<i class="fas fa-map-marker-alt fa-fw"></i>
+								</div>
+								<p><a href="https://maps.app.goo.gl/x1J8nHeGg2RTMYaL9" target="_blank">
+									Sampoerna Strategic Square, North Tower, Jln. Jenderal Sudirman Kav 45-46 Jakarta, Indonesia, 12930<br />Lantai 28 - Head Office&nbsp;<br />Lantai LG, No.12 - Offline Store Jakarta +62 813-8538-5234</a></p>
+							</div>
+							<div class="address d-flex">
+								<div class="info-icon">
+									<i class="fas fa-map-marker-alt fa-fw"></i>
+								</div>
+								<p><a href="https://maps.app.goo.gl/7vuJHyydT5DWBVud8" target="_blank">
+									BG Junction Mall, Lantai G unit B-77A, Jln. Bubutan No. 1 -7, Surabaya, Indonesia, 60174 - Offline Store Surabaya +62 822 2810 1819</a></p>
+							</div>
+							<div class="info-call d-flex">
+								
+								<div class="info-icon">
+									<i class="fas fa-phone-alt fa-fw"></i>
+								</div>
+																
+								<p><a href="tel:SedangDalamPemeliharaan" target="_blank">Sedang Dalam Pemeliharaan</a></p>
+							
+							</div>
+							<div class="info-call  d-flex">
+								<div class="info-icon">
+									<i class="fab fa-whatsapp fa-fw"></i>
+								</div>
+								<p><a href="https://wa.me/628176666234" target="_blank">+6281 7666 6234</a></p>
+							</div>
+							<div class="info-call  d-flex">
+								<div class="info-icon">
+									<i class="far fa-envelope fa-fw"></i>
+								</div>
+								<p><a href="mailto:info@sampoernagold.com" target="_blank">info@sampoernagold.com</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-6 col-6">
+					<div class="widget widget_links">
+						<h4>Sitemap</h4>
+						<ul class="footer-link">
+							<a href="https://sampoernagold.com"><li>Beranda</li></a>
+							<a href="https://sampoernagold.com/about-us"><li>Tentang Kami</li></a>
+							<a href="https://sampoernagold.com/product"><li>Produk</li></a>
+							<a href="https://sampoernagold.com/news"><li>Berita & Artikel</li></a>
+							<a href="https://sampoernagold.com/contact-us"><li>Hubungi Kami</li></a>							
+						</ul>
+						<div class="icon-footer mt-3">
+							<a href="https://www.instagram.com/warissampoernagold" class="border-transparent" title="Instagram" target="_blank">
+								<i class="fab fa-instagram"></i>							
+							</a>
+							<a href="https://www.facebook.com/warissampoernagold" class="border-transparent" title="Facebook" target="_blank">
+								<i class="fab fa-facebook"></i>								
+							</a>
+							<a href="https://www.tiktok.com/@warissampoernagold" class="border-transparent" title="Tiktok" target="_blank">
+								<i class="fab fa-tiktok"></i>								
+							</a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-lg-4 col-md-6 col-6">
+					<div class="row">
+						<div class="col-md-8 col-12">
+							<div class="widget widget_links">
+								<h4>Dilindungi oleh:</h4>
+								<img src="https://sampoernagold.com/assets/front-end/images/img-ssl.png" alt="SSL Connection">
+							</div>
+						</div>
+						<div class="col-lg-4">
+							<div class="widget widget_links btn-top text-center">
+								<div id="gotoTop">
+									<i class="fas fa-chevron-up"></i>
+								</div>
+								<span class="text-color-gold">Kembali ke Atas</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	<div id="copyrights">
+		<div class="container">
+			<div class="line-separator"></div>
+			<div class="row col-mb-30">
+				<div class="col-md-12 text-center text-md-start text-white pt-3">
+					
+				</div>
+
+			</div>
+
+		</div>
+	</div><!-- #copyrights end -->
+</footer>		
+    </div>
+
+    <!-- WA Button -->
+					<a href="https://api.whatsapp.com/send?phone=628176666234" class="float-wa" target="_blank">
+			<i class="wa-float">
+			<svg xmlns="http://www.w3.org/2000/svg" fill='#ffffff' width="40" height="40" viewBox="0 2 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.403,5.633C16.708,3.936,14.454,3.001,12.053,3	c-4.948,0-8.976,4.027-8.978,8.977c0,1.582,0.413,3.126,1.198,4.488L3,21.116l4.759-1.249c1.312,0.715,2.788,1.092,4.29,1.093h0.004	l0,0c4.947,0,8.975-4.027,8.977-8.977C21.03,9.585,20.098,7.33,18.403,5.633 M12.053,19.445H12.05	c-1.339-0.001-2.652-0.36-3.798-1.041l-0.272-0.162l-2.824,0.741l0.753-2.753l-0.177-0.282c-0.747-1.188-1.141-2.561-1.141-3.971	c0.002-4.114,3.349-7.461,7.465-7.461c1.993,0.001,3.866,0.778,5.275,2.188c1.408,1.411,2.184,3.285,2.183,5.279	C19.512,16.097,16.165,19.445,12.053,19.445 M16.146,13.856c-0.225-0.113-1.327-0.655-1.533-0.73	c-0.205-0.075-0.354-0.112-0.504,0.112s-0.58,0.729-0.711,0.879s-0.262,0.168-0.486,0.056s-0.947-0.349-1.804-1.113	c-0.667-0.595-1.117-1.329-1.248-1.554s-0.014-0.346,0.099-0.458c0.101-0.1,0.224-0.262,0.336-0.393	c0.112-0.131,0.149-0.224,0.224-0.374s0.038-0.281-0.019-0.393c-0.056-0.113-0.505-1.217-0.692-1.666	C9.627,7.787,9.442,7.845,9.304,7.839c-0.13-0.006-0.28-0.008-0.429-0.008c-0.15,0-0.393,0.056-0.599,0.28	C8.07,8.336,7.491,8.878,7.491,9.982c0,1.104,0.804,2.171,0.916,2.321c0.112,0.15,1.582,2.415,3.832,3.387	c0.536,0.231,0.954,0.369,1.279,0.473c0.537,0.171,1.026,0.146,1.413,0.089c0.431-0.064,1.327-0.542,1.514-1.066	c0.187-0.524,0.187-0.973,0.131-1.067C16.52,14.025,16.369,13.968,16.146,13.856"/></svg>
+			</i>
+		</a>
+	
+	<!-- JavaScripts
+	============================================= -->
+	<script src="https://sampoernagold.com/assets/front-end/js/functions.bundle.js?v=4"></script>
+	<script src="https://sampoernagold.com/assets/front-end/js/swiper.js?v=4"></script>
+	
+	<script src="https://sampoernagold.com/assets/front-end/js/plugins.min.js"></script>
+	<script src="https://sampoernagold.com/assets/front-end/js/components/timepicker.js"></script>
+	<script src="https://sampoernagold.com/assets/front-end/js/components/datepicker.js"></script>
+
+	<script src="https://sampoernagold.com/assets/front-end/js/components/daterangepicker.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js" integrity="sha512-2ImtlRlf2VVmiGZsjm9bEyhjGW4dU7B6TNwh/hx/iSByxNENtj3WVE6o/9Lj4TJeVXPi4bnOIMXFIJJAeufa0A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+	<script type="text/javascript">
+		jQuery(function() {
+			var containerSelector = $('.datepicker-custom').length ? '.datepicker-custom' : 'body';
+
+			jQuery('.component-datepicker.default').datepicker({
+				autoclose: true,
+				startDate: "today",
+				container: containerSelector
+			});
+
+			jQuery('.component-datepicker.today').datepicker({
+				autoclose: true,
+				todayHighlight: true,
+				format: 'dd/mm/yyyy',
+				 container: containerSelector
+			});
+
+			jQuery('.component-datepicker.past-enabled').datepicker({
+				autoclose: true,
+			});
+
+			jQuery('.component-datepicker.format').datepicker({
+				autoclose: true,
+				format: "dd-mm-yyyy",
+			});
+
+			jQuery('.component-datepicker.autoclose').datepicker();
+
+			jQuery('.component-datepicker.disabled-week').datepicker({
+				autoclose: true,
+				daysOfWeekDisabled: "0"
+			});
+
+			jQuery('.component-datepicker.highlighted-week').datepicker({
+				autoclose: true,
+				daysOfWeekHighlighted: "0"
+			});
+
+			jQuery('.component-datepicker.mnth').datepicker({
+				autoclose: true,
+				minViewMode: 1,
+				format: "mm/yy"
+			});
+
+			jQuery('.component-datepicker.multidate').datepicker({
+				multidate: true,
+				multidateSeparator: " , "
+			});
+
+			jQuery('.component-datepicker.input-daterange').datepicker({
+				autoclose: true
+			});
+
+			jQuery('.component-datepicker.inline-calendar').datepicker();
+
+			jQuery('.datetimepicker').datetimepicker({
+				showClose: true
+			});
+
+			jQuery('.datetimepicker1').datetimepicker({
+				format: 'LT',
+				showClose: true
+			});
+
+			jQuery('.datetimepicker2').datetimepicker({
+				inline: true,
+				sideBySide: true
+			});
+
+			jQuery('.datetimepicker3,.datetimepicker4').datetimepicker();
+		});
+	</script>
+	<script>
+		function validatePhoneNumber(phoneNumber) {
+			// Hanya izinkan karakter angka 0-9 saja
+			if (!/^[0-9]+$/.test(phoneNumber)) {
+				return false;
+			}
+
+			// Cek prefix yang diperbolehkan
+			const validPrefixes = ['62', '081', '082', '083', '085', '087', '088', '089'];
+			if (!validPrefixes.some(prefix => phoneNumber.startsWith(prefix))) {
+				return false;
+			}
+
+			// Panjang harus antara 10–15 digit
+			if (phoneNumber.length < 10 || phoneNumber.length > 15) {
+				return false;
+			}
+
+			return true;
+		}
+	</script>
+	<script>
+		document.querySelectorAll('.dropdown-menu a').forEach(link => {
+			link.addEventListener('click', function(e) {
+				e.preventDefault();
+
+				const targetId = this.getAttribute('href').split('#')[1];
+				const targetElement = document.getElementById(targetId);
+
+				if (targetElement) {
+					targetElement.scrollIntoView({
+						behavior: 'smooth',
+						block: 'start'
+					});
+				} else {
+					window.location.href = this.getAttribute('href');
+				}
+			});
+		});
+	</script>
+	<script>
+		$(function () {
+
+			const $menuItem = $('.menu-item-call');
+			const $icon = $('.menu-arrow i');
+
+			$('.menu-call').on('click', function (e) {
+				e.preventDefault();
+				e.stopPropagation();
+
+				$menuItem.toggleClass('active');
+
+				if ($menuItem.hasClass('active')) {
+					$icon.removeClass('fa-chevron-down')
+						 .addClass('fa-chevron-up');
+				} else {
+					$icon.removeClass('fa-chevron-up')
+						 .addClass('fa-chevron-down');
+				}
+			});
+
+			$(document).on('click', function (e) {
+				if (!$(e.target).closest('.menu-item-call').length) {
+					$menuItem.removeClass('active');
+					$icon.removeClass('fa-chevron-up')
+						 .addClass('fa-chevron-down');
+				}
+			});
+
+		});
+	</script>
+	<script>
+		$(function() {
+			$(document).on('keyup', '.waris-only-string', function() {
+				$(this).val($(this).val().replace(/[^a-zA-Z\s]/g, ''));
+			});
+
+			$(document).on('keyup', '.waris-only-numeric', function() {
+				$(this).val($(this).val().replace(/[^0-9]/g, ''));
+			});
+
+			$(document).on('keyup', '.waris-only-special', function() {
+				$(this).val($(this).val().replace(/[^a-zA-Z0-9 ,\.?!:;'"()\-\s]/g, ''));
+			});
+		});
+	</script>
+	<script>
+    var EcMainSlider = new Swiper('.ec-slider.swiper-container', {
+        loop: true,
+        speed: 2000,
+        effect: "slide",
+        autoplay: {
+            delay: 7000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        }
+    });
+</script>
+<script src="https://unpkg.com/lightweight-charts@4.1.4/dist/lightweight-charts.standalone.production.js"></script>
+<script>    
+    $(function() {
+        let chart, areaSeries;
+
+        function getIntervalByDevice() {
+            const width = window.innerWidth;
+
+            if (width <= 768) {
+                return '6m';
+            } else if (width <= 1024) {
+                return '4m';
+            } else {
+                return '3m';
+            }
+        }
+        
+        function isMobileView() {
+            return window.innerWidth <= 768;
+        }
+
+        function loadChart(interval = null) {    
+            if (!interval) {
+                interval = getIntervalByDevice();
+                console.log('Device interval:', interval);
+            }
+
+            $.ajax({
+                type: "GET",
+                url: "https://sampoernagold.com/ajax/chart_daily_price",
+                data: { 
+                    interval: interval 
+                },
+                success: function(result) {
+                    const formattedData = result.map(item => ({
+                        time: item[0] + (7 * 60 * 60), // UNIX timestamp dalam detik
+                        value: item[1],
+                    }));
+
+                    const container = document.getElementById('containerGrafik');
+
+                    if (!chart) {
+                        chart = LightweightCharts.createChart(container, {
+                            width: container.clientWidth,
+                            height: container.clientHeight,
+                            layout: {
+                                backgroundColor: '#ffffff',
+                                textColor: '#333',
+                            },
+                            grid: {
+                                vertLines: { color: '#e1e1e1' },
+                                horzLines: { color: '#e1e1e1' },
+                            },
+                            rightPriceScale: { borderColor: '#cccccc' },
+                            timeScale: {
+                                borderColor: '#cccccc',
+                                lockVisibleTimeRangeOnResize: true,
+                            },
+                            handleScroll: !isMobileView(),
+                            handleScale: !isMobileView(),
+                            localization: {
+                                timeFormatter: businessDayOrTimestamp => {
+                                    const date = new Date(
+                                        businessDayOrTimestamp.year ? `${businessDayOrTimestamp.year}-${businessDayOrTimestamp.month}-${businessDayOrTimestamp.day}`
+                                            : businessDayOrTimestamp * 1000
+                                    );
+
+                                    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+                                    const day = date.getDate().toString().padStart(2, '0');
+                                    const month = months[date.getMonth()];
+                                    const year = date.getFullYear();
+
+                                    return `${day} ${month} ${year}`;
+                                }
+                            }
+                        });
+
+                        areaSeries = chart.addAreaSeries({
+                            topColor: '#B72731',
+                            bottomColor: 'rgba(183, 39, 49, 0.04)',
+                            lineColor: '#B72731',
+                            lineWidth: 2,
+                        });
+
+                        areaSeries.applyOptions({
+                            priceFormat: {
+                                type: 'custom',
+                                precision: 0,
+                                minMove: 1,
+                                formatter: price => number_format(price, 0, '.', ','),
+                            },
+                        });
+
+                        chart.subscribeCrosshairMove(function(param) {
+                            if (param.point && param.seriesData.get(areaSeries)) {
+                                const dateObj = new Date(param.time * 1000);
+
+                                if (isNaN(dateObj)) return;
+
+                                const value = param.seriesData.get(areaSeries).value;
+                                const formattedValue = new Intl.NumberFormat('id-ID', {
+                                    style: 'currency',
+                                    currency: 'IDR',
+                                    minimumFractionDigits: 0,
+                                }).format(value);
+
+                                const day = dateObj.getDate().toString().padStart(2, '0');
+                                const month = dateObj.toLocaleString('en-US', { month: 'short' });
+                                const year = dateObj.getFullYear();
+                                const formattedDate = `${day} ${month} ${year}`;
+
+                                $('#containerGrafik').attr('title', `${formattedValue}\n${formattedDate}`);
+                            }
+                        });
+
+                        // Update ukuran dan opsi ketika window diresize
+                        window.addEventListener('resize', () => {
+                            chart.resize(container.clientWidth, 400);
+                            chart.applyOptions({
+                                handleScroll: !isMobileView(),
+                                handleScale: !isMobileView(),
+                            });
+                        });
+                    }
+
+                    $('#containerGrafik').find('a').hide();
+                    areaSeries.setData(formattedData);
+                    chart.timeScale().fitContent();
+                },
+                error: function(xhr, status, error) {
+                    console.error('AJAX error:', status, error);
+                }
+            });
+        }
+
+        loadChart();
+
+        $('.chart-filter').on('click', function() {
+            const interval = $(this).data('interval');
+            loadChart(interval);
+        });
+
+        function number_format(number, decimals, dec_point, thousands_sep) {
+            var n = !isFinite(+number) ? 0 : +number,
+                prec = !isFinite(+decimals) ? 0 : Math.abs(decimals),
+                sep = (typeof thousands_sep === 'undefined') ? ',' : thousands_sep,
+                dec = (typeof dec_point === 'undefined') ? '.' : dec_point,
+                toFixedFix = function(n, prec) {
+                    var k = Math.pow(10, prec);
+                    return Math.round(n * k) / k;
+                },
+                s = (prec ? toFixedFix(n, prec) : Math.round(n)).toString().split('.');
+            if (s[0].length > 3) {
+                s[0] = s[0].replace(/\B(?=(?:\d{3})+(?!\d))/g, sep);
+            }
+            if ((s[1] || '').length < prec) {
+                s[1] = s[1] || '';
+                s[1] += new Array(prec - s[1].length + 1).join('0');
+            }
+            return s.join(dec);
+        }
+    });
+</script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+
+        const ytList = ["9mMmGzjyF2A","bqxmTq-cid4"];
+        const mainVideo = document.querySelector('.main-video lite-youtube');
+
+        if (ytList.length > 0 && mainVideo) {
+            setMainVideoThumbnail(ytList[0]);
+        }
+
+        // Fungsi untuk mengganti video utama dengan hanya thumbnail
+        function setMainVideoThumbnail(videoId) {
+            mainVideo.setAttribute('videoid', videoId);
+            mainVideo.style.backgroundImage = `url('https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg')`;            
+        }
+
+        // Fungsi untuk memulai pemutaran video utama
+        function playMainVideo(videoId) {
+            mainVideo.innerHTML = ''; // Hapus konten sebelumnya
+            const iframe = document.createElement('iframe');
+            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+            iframe.allow = "autoplay; encrypted-media";
+            iframe.setAttribute("allowfullscreen", "");
+            mainVideo.appendChild(iframe);
+        }
+       
+        class LiteYTEmbed extends HTMLElement {
+            connectedCallback() {
+                this.videoId = this.getAttribute('videoid');
+                this.style.backgroundImage = `url('https://i.ytimg.com/vi/${this.videoId}/maxresdefault.jpg')`;
+
+                // Klik pada elemen ini akan memulai pemutaran video
+                this.addEventListener('click', () => {
+                    setMainVideoThumbnail(this.videoId);
+                    playMainVideo(this.videoId);
+                });
+            }
+        }
+
+        customElements.define('lite-youtube', LiteYTEmbed);
+    });
+</script>
+<script>
+	$(function(){
+		var $btnAddCart  = $('.btn-add-cart');
+		$btnAddCart.click(function(e){
+			e.preventDefault();
+			var productId = $(this).data('product-id');
+			var quantity = $(this).data('quantity');
+
+			$.ajax({
+				url: "https://sampoernagold.com/add-cart",
+				method: "POST",
+				data: {
+					product_id: productId,
+					quantity: quantity
+				},
+				headers: {
+					'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content'),
+					'Accept': 'application/json'
+				},
+				success: function (response) {
+					console.log(response);
+					if(response.status){
+						$('.top-cart-number').html(response.quantity);
+						$('#alertCartModal').modal('show');
+
+						setTimeout(function() {
+							$('#alertCartModal').modal('hide');
+						}, 5000);
+
+						//refresh cart header item
+						$.ajax({
+							url: 'https://sampoernagold.com/refresh-cart-header',
+							type: 'GET',
+							success: function(response) {
+								$('.top-cart-content').html(response.html);
+								bindQuantityButtons();
+							},
+							error: function(xhr) {
+								console.error('Error refreshing cart:', xhr);
+							}
+						});
+					}
+				},
+				error: function (xhr, status, error) {
+					console.error(xhr.responseText);
+				}
+			});
+		});
+
+	});
+</script>
+<script>
+$(document).ready(function () {
+    localStorage.removeItem('selectedAddress');
+    localStorage.removeItem('currentStep');
+
+    let currentStep = parseInt(localStorage.getItem('currentStep')) || 1;
+
+    const $topCartTrigger = $('#top-cart-trigger');
+    const $topCartContent = $('.top-cart-content');
+    const $topCart = $('#top-cart');
+
+    let cartTimeout;
+
+    // Fungsi utama untuk buka/tutup cart sesuai step
+    function handleCartTrigger(step) {
+        if (step === 2) {
+            $topCart.removeClass('top-cart-open');
+            $topCart.addClass('disabled-cart');
+        } else {
+            $topCart.removeClass('disabled-cart');
+        }
+    }
+
+    // Hover buka cart
+    $topCartTrigger.on('mouseenter', function () {
+        if (!$topCart.hasClass('disabled-cart')) {
+            clearTimeout(cartTimeout);
+            $topCart.addClass('top-cart-open');
+        }
+    });
+
+    // Hover tetap terbuka di isi cart
+    $topCartContent.on('mouseenter', function () {
+        clearTimeout(cartTimeout);
+    });
+
+    // Mouse keluar dari trigger atau content
+    $topCartTrigger.add($topCartContent).on('mouseleave', function () {
+        cartTimeout = setTimeout(() => {
+            $topCart.removeClass('top-cart-open');
+        }, 200); // Delay 200ms
+    });
+
+    // Listener perubahan step
+    window.addEventListener('stepChanged', function (e) {
+        const newStep = parseInt(e.detail.step);
+        console.log('Step berubah jadi:', newStep);
+        currentStep = newStep;
+        handleCartTrigger(newStep);
+    });
+
+    // Klik tombol update quantity
+    $(document).on('click', '.top-cart-items .btn-quantity', function () {
+        let $input = $(this).closest('.top-cart-item-desc').find('[name="quantity"]');
+        let $max = $(this).closest('.top-cart-item-desc').find('[name="quantity"]').data('max');
+        let product = $(this).closest('.top-cart-item').find('[name="product_id"]').val();
+
+        let inputValue = parseInt($input.val());
+        if(inputValue > $max) {
+            inputValue = $max;
+            $input.val($max);
+        }
+
+        updateCartMain(product, inputValue);
+    });
+
+    // Jalankan saat awal
+    handleCartTrigger(currentStep);
+
+    $(document).on('click', '.remove-cart', function(e) {
+        e.preventDefault();
+        var productId = $(this).data('product-id');
+        $.ajax({
+            url: "https://sampoernagold.com/delete-cart",
+            method: "POST",
+            data: {
+                product_id: productId,
+            },
+            headers: {
+                'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content'),
+                'Accept': 'application/json'
+            },
+            success: function (response) {
+                console.log(response);
+                if(response.status){
+                    $.ajax({
+                        url: 'https://sampoernagold.com/refresh-cart-first',
+                        type: 'GET',
+                        success: function(response) {
+                            $('#refreshCartFirst').html(response.html);
+                        },
+                        error: function(xhr) {
+                            console.error('Error refreshing cart:', xhr);
+                        }
+                    });
+
+                    $.ajax({
+                        url: 'https://sampoernagold.com/refresh-cart-item',
+                        type: 'GET',
+                        success: function(response) {
+                            $('#refreshItemCart').html(response.html);
+                        },
+                        error: function(xhr) {
+                            console.error('Error refreshing cart:', xhr);
+                        }
+                    });
+
+                    $('.top-cart-number').html(response.quantity);
+
+                    $.ajax({
+                        url: 'https://sampoernagold.com/refresh-cart-header',
+                        type: 'GET',
+                        success: function(response) {
+                            $('.top-cart-content').html(response.html);
+                        },
+                        error: function(xhr) {
+                            console.error('Error refreshing cart:', xhr);
+                        }
+                    });
+                }
+            },
+            error: function (xhr, status, error) {
+                console.error(xhr.responseText);
+            }
+        });
+
+    });
+
+    function bindQuantityButtons() {
+        // Pertama, unbind event yang sudah ada untuk mencegah multiple binding
+        $(document).off('click', '.top-cart-items .quantity .plus, .top-cart-items .quantity .minus');
+
+        // Kemudian bind event baru
+        $(document).on('click', '.top-cart-items .quantity .plus, .top-cart-items .quantity .minus', function(e) {
+            e.preventDefault();
+
+            // Cek apakah event sudah diproses
+            if (e.handled !== true) {
+                let $qty = $(this).closest('.quantity').find('.qty');
+                let currentVal = parseInt($qty.val());
+                let productId = $(this).closest('.quantity').find('[name="product_id"]').val();
+
+                if ($(this).hasClass('plus')) {
+                    currentVal += 1;
+                } else if ($(this).hasClass('minus')) {
+                    if(currentVal <= 1){
+                        return;
+                    }
+                    currentVal -= 1;
+                }
+
+                // Update nilai quantity untuk product yang diklik saja
+                $qty.val(currentVal);
+
+                // Update cart
+                setTimeout(function() {
+                    updateCartMain(productId, currentVal);
+                }, 100);
+
+                // Tandai event sudah diproses
+                e.handled = true;
+            }
+            return false;
+        });
+    }
+
+}); // end of document ready
+
+function updateCartMain(productId, currentStock) {
+    $.ajax({
+        url: "https://sampoernagold.com/ajax/calculate-cart",
+        type: 'POST',
+        data: {
+            "_token": "rZcLZsLTomvdFK7ZFQyS3tnLGI0vlUr5lmsSz9i3",
+            'product_id': productId,
+            'quantity': currentStock,
+        },
+        dataType: "json",
+        success: ((response) => {
+            let totalProduct = 0;
+            $.each(response.data.item, (i, e) => {
+                $('#totalInfo').text(response.data.total_format);
+                $('.totalAll').text(response.data.total_format);
+                if(e.product_id == productId){
+                    $('.product-'+e.product_id).find('.input').val(e.quantity);
+                    $('.product-'+e.product_id).find('.input').html(e.quantity);
+                    $('.product-'+e.product_id).find('.product-item-totle').html(e.total_format);
+                    $('.product-'+e.product_id).find('.quantity-ajax').html(e.quantity);
+                }
+            });
+
+            $('.top-cart-number').html(response.data.quantity);
+
+            $.ajax({
+                url: 'https://sampoernagold.com/refresh-cart-first',
+                type: 'GET',
+                success: function(response) {
+                    $('#refreshCartFirst').html(response.html);
+                },
+                error: function(xhr) {
+                    console.error('Error refreshing cart:', xhr);
+                }
+            });
+
+            $.ajax({
+                url: 'https://sampoernagold.com/refresh-cart',
+                type: 'GET',
+                success: function(response) {
+                    // Update isi tbody cart dengan konten baru dari server
+                    $('#cartRefresh tbody').html(response.html);
+                },
+                error: function(xhr) {
+                    console.error('Error refreshing cart:', xhr);
+                }
+            });
+
+            $.ajax({
+                url: 'https://sampoernagold.com/refresh-cart-item',
+                type: 'GET',
+                success: function(response) {
+                    $('#refreshItemCart').html(response.html);
+                },
+                error: function(xhr) {
+                    console.error('Error refreshing cart:', xhr);
+                }
+            });
+
+            let courierAlreadyRun = false;
+
+            function runCourier(targetDistric, postalCode, province, regency, districtName) {
+                getPromiseCourier(targetDistric, postalCode, province, regency, districtName);
+            }
+
+            // Fungsi baca alamat dari localStorage dan jalankan courier
+            function loadAddressFromStorage() {
+                const addr = localStorage.getItem('selectedAddress');
+                if (addr) {
+                    const data = JSON.parse(addr);
+                    runCourier(data.districs, data.postalcode, data.provincename, data.regencyname, data.districtname);
+                }
+            }
+
+            $(document).ready(function() {
+                loadAddressFromStorage();
+            });
+
+            window.addEventListener('storage', function(e) {
+                if (e.key === 'selectedAddress') {
+                    loadAddressFromStorage();
+                }
+            });
+
+            window.addEventListener('addressChanged', function (e) {
+                const data = e.detail;
+                console.log("Custom event received:", data);
+                runCourier(data.districs, data.postalcode, data.provincename, data.regencyname, data.districtname);
+                courierAlreadyRun = true;
+            });
+
+            // Jika event custom sempat dipicu sebelum listener siap, simpan dulu data di temp dan dispatch ulang
+            if (window.tempAddressData) {
+                const event = new CustomEvent('addressChanged', { detail: window.tempAddressData });
+                window.dispatchEvent(event);
+                console.log("Re-dispatched addressChanged from tempAddressData");
+                window.tempAddressData = null;
+            }
+
+            // Jalankan courier default
+            let defaultTargetDistric = "";
+            let defaultPostalCode = "";
+            let defaultProvince = "";
+            let defaultRegency = "";
+            let defaultDistrictName = "";
+
+            if (!courierAlreadyRun && window.location.pathname === '/cart' && defaultTargetDistric !== '0' && defaultTargetDistric !== '') {
+                runCourier(defaultTargetDistric, defaultPostalCode, defaultProvince, defaultRegency, defaultDistrictName);
+                courierAlreadyRun = true;
+            }
+        })
+    });
+}
+</script>
+</body>
+</html>

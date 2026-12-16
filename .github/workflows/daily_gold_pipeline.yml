@@ -1,0 +1,96 @@
+name: Daily Gold Price Pipeline
+
+on:
+  schedule:
+    # 09:30 WIB (UTC+7) == 02:30 UTC
+    - cron: "30 2 * * *"
+    # 15:00 WIB (UTC+7) == 08:00 UTC
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-gold-pipeline
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-summarize:
+    name: Scrape Daily Gold Prices & Summarize
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run daily gold price pipeline (fail-soft)
+        id: run_pipeline
+        run: |
+          set +e
+          python run_daily.py
+          EXIT_CODE=$?
+          echo "exit_code=${EXIT_CODE}" >> "${GITHUB_OUTPUT}"
+          exit 0
+
+      - name: Publish daily summary to job summary
+        run: |
+          if [ -f reports/latest_summary.md ]; then
+            cat reports/latest_summary.md >> "${GITHUB_STEP_SUMMARY}"
+          fi
+
+      - name: Commit and push updated datasets & reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add -f data/gold_prices.parquet data/gold_prices.csv reports/
+          if [ -z "$(git status --porcelain data/gold_prices.parquet data/gold_prices.csv reports/)" ]; then
+            echo "No dataset or report changes to commit."
+            exit 0
+          fi
+
+          DATE_WIB=$(TZ='Asia/Jakarta' date +%Y-%m-%d)
+          git commit -m "chore(data): daily gold prices & summary ${DATE_WIB}"
+          git push
+
+      - name: Evaluate conditional scraper alerts
+        id: alerts
+        env:
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          ALERT_SLACK_WEBHOOK_URL: ${{ secrets.ALERT_SLACK_WEBHOOK_URL }}
+          ALERT_TELEGRAM_BOT_TOKEN: ${{ secrets.ALERT_TELEGRAM_BOT_TOKEN }}
+          ALERT_TELEGRAM_CHAT_ID: ${{ secrets.ALERT_TELEGRAM_CHAT_ID }}
+        run: |
+          python -m src.reporting.alerts \
+            --summary reports/latest_summary.json \
+            --output-md /tmp/scraper_alert.md
+
+      - name: Open or update GitHub Issue on active source failure
+        if: steps.alerts.outputs.alert_triggered == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE_WIB=$(TZ='Asia/Jakarta' date +%Y-%m-%d)
+          gh label create "scraper-alert" --color "d93f0b" --description "Automated gold price scraper alert" --force || true
+          OPEN_ISSUE=$(gh issue list --label "scraper-alert" --state open --json number --jq '.[0].number' || true)
+          if [ -n "${OPEN_ISSUE}" ]; then
+            gh issue comment "${OPEN_ISSUE}" --body-file /tmp/scraper_alert.md
+          else
+            gh issue create \
+              --title "[Scraper Alert] Daily Gold Pipeline Issue (${DATE_WIB})" \
+              --label "scraper-alert" \
+              --body-file /tmp/scraper_alert.md
+          fi

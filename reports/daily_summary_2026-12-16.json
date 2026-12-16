@@ -1,0 +1,323 @@
+{
+  "price_date": "2026-12-16",
+  "generated_at_utc": "2026-12-16T03:20:33Z",
+  "total_daily_records": 3,
+  "digital_gold_benchmark": {
+    "highlights": {
+      "count": 3,
+      "median_buy_per_gram_idr": 2226000.0,
+      "median_buyback_per_gram_idr": 2153000.0,
+      "lowest_buy": {
+        "source_id": "src_a",
+        "brand": "PLATFORM_SPOT",
+        "series": "REGULER",
+        "price_per_gram_buy_idr": 2217000.0,
+        "price_per_gram_buyback_idr": 2144000.0,
+        "spread_per_gram_idr": 73000.0,
+        "spread_pct": 3.2927
+      },
+      "highest_buyback": {
+        "source_id": "src_c",
+        "brand": "PLATFORM_SPOT",
+        "series": "REGULER",
+        "price_per_gram_buy_idr": 2257000.0,
+        "price_per_gram_buyback_idr": 2189000.0,
+        "spread_per_gram_idr": 68000.0,
+        "spread_pct": 3.0128
+      },
+      "narrowest_spread_per_gram": {
+        "source_id": "src_c",
+        "brand": "PLATFORM_SPOT",
+        "series": "REGULER",
+        "price_per_gram_buy_idr": 2257000.0,
+        "price_per_gram_buyback_idr": 2189000.0,
+        "spread_per_gram_idr": 68000.0,
+        "spread_pct": 3.0128
+      },
+      "widest_spread_per_gram": {
+        "source_id": "src_a",
+        "brand": "PLATFORM_SPOT",
+        "series": "REGULER",
+        "price_per_gram_buy_idr": 2217000.0,
+        "price_per_gram_buyback_idr": 2144000.0,
+        "spread_per_gram_idr": 73000.0,
+        "spread_pct": 3.2927
+      }
+    },
+    "items": [
+      {
+        "source_id": "src_a",
+        "product_type": "digital_gold",
+        "brand": "PLATFORM_SPOT",
+        "series": "REGULER",
+        "weight_gram": 1.0,
+        "price_per_gram_buy_idr": 2217000.0,
+        "price_per_gram_buyback_idr": 2144000.0,
+        "spread_per_gram_idr": 73000.0,
+        "spread_pct": 3.2927,
+        "prev_date": null,
+        "dod_buy_idr": null,
+        "dod_buy_pct": null,
+        "dod_buyback_idr": null,
+        "dod_buyback_pct": null
+      },
+      {
+        "source_id": "src_b",
+        "product_type": "digital_gold",
+        "brand": "PLATFORM_SPOT",
+        "series": "REGULER",
+        "weight_gram": 1.0,
+        "price_per_gram_buy_idr": 2226000.0,
+        "price_per_gram_buyback_idr": 2153000.0,
+        "spread_per_gram_idr": 73000.0,
+        "spread_pct": 3.2794,
+        "prev_date": null,
+        "dod_buy_idr": null,
+        "dod_buy_pct": null,
+        "dod_buyback_idr": null,
+        "dod_buyback_pct": null
+      },
+      {
+        "source_id": "src_c",
+        "product_type": "digital_gold",
+        "brand": "PLATFORM_SPOT",
+        "series": "REGULER",
+        "weight_gram": 1.0,
+        "price_per_gram_buy_idr": 2257000.0,
+        "price_per_gram_buyback_idr": 2189000.0,
+        "spread_per_gram_idr": 68000.0,
+        "spread_pct": 3.0128,
+        "prev_date": null,
+        "dod_buy_idr": null,
+        "dod_buy_pct": null,
+        "dod_buyback_idr": null,
+        "dod_buyback_pct": null
+      }
+    ]
+  },
+  "physical_1g_benchmark": {
+    "highlights": {
+      "count": 0,
+      "median_buy_per_gram_idr": null,
+      "median_buyback_per_gram_idr": null,
+      "lowest_buy": null,
+      "highest_buyback": null,
+      "narrowest_spread_per_gram": null,
+      "widest_spread_per_gram": null
+    },
+    "items": []
+  },
+  "brand_comparison": {
+    "ANTAM": {
+      "brand_median_buy_per_gram_idr": null,
+      "brand_median_buyback_per_gram_idr": null,
+      "distributors": []
+    },
+    "UBS": {
+      "brand_median_buy_per_gram_idr": null,
+      "brand_median_buyback_per_gram_idr": null,
+      "distributors": []
+    },
+    "GALERI_24": {
+      "brand_median_buy_per_gram_idr": null,
+      "brand_median_buyback_per_gram_idr": null,
+      "distributors": []
+    }
+  },
+  "dod_movements": [
+    {
+      "segment": "digital_gold",
+      "source_id": "src_a",
+      "product_type": "digital_gold",
+      "brand": "PLATFORM_SPOT",
+      "series": "REGULER",
+      "weight_gram": 1.0,
+      "price_per_gram_buy_idr": 2217000.0,
+      "price_per_gram_buyback_idr": 2144000.0,
+      "spread_per_gram_idr": 73000.0,
+      "spread_pct": 3.2927,
+      "prev_date": null,
+      "dod_buy_idr": null,
+      "dod_buy_pct": null,
+      "dod_buyback_idr": null,
+      "dod_buyback_pct": null
+    },
+    {
+      "segment": "digital_gold",
+      "source_id": "src_b",
+      "product_type": "digital_gold",
+      "brand": "PLATFORM_SPOT",
+      "series": "REGULER",
+      "weight_gram": 1.0,
+      "price_per_gram_buy_idr": 2226000.0,
+      "price_per_gram_buyback_idr": 2153000.0,
+      "spread_per_gram_idr": 73000.0,
+      "spread_pct": 3.2794,
+      "prev_date": null,
+      "dod_buy_idr": null,
+      "dod_buy_pct": null,
+      "dod_buyback_idr": null,
+      "dod_buyback_pct": null
+    },
+    {
+      "segment": "digital_gold",
+      "source_id": "src_c",
+      "product_type": "digital_gold",
+      "brand": "PLATFORM_SPOT",
+      "series": "REGULER",
+      "weight_gram": 1.0,
+      "price_per_gram_buy_idr": 2257000.0,
+      "price_per_gram_buyback_idr": 2189000.0,
+      "spread_per_gram_idr": 68000.0,
+      "spread_pct": 3.0128,
+      "prev_date": null,
+      "dod_buy_idr": null,
+      "dod_buy_pct": null,
+      "dod_buyback_idr": null,
+      "dod_buyback_pct": null
+    }
+  ],
+  "health_matrix": [
+    {
+      "source_id": "logammulia",
+      "status": "DISABLED_WAF_BLOCKED",
+      "valid_count": 0,
+      "quarantined_count": 0,
+      "latency_ms": 0.0,
+      "fetch_strategy": null,
+      "error": "Blocked by Akamai Edge WAF (HTTP 403 Access Denied). Antam distributor prices covered via galeri24, pegadaian, indogold, and anekalogam.",
+      "metadata": {
+        "target_url": "https://logammulia.com/harga-hari-ini/emas",
+        "bypass_attempted": false
+      }
+    },
+    {
+      "source_id": "pluang",
+      "status": "DISABLED_WAF_BLOCKED",
+      "valid_count": 0,
+      "quarantined_count": 0,
+      "latency_ms": 0.0,
+      "fetch_strategy": null,
+      "error": "Blocked by Akamai Edge WAF (HTTP 403 Access Denied). No bypass attempted.",
+      "metadata": {
+        "target_url": "https://pluang.com/asset/gold",
+        "bypass_attempted": false
+      }
+    },
+    {
+      "source_id": "sakumas",
+      "status": "DEFERRED_ORIGIN_DOWN",
+      "valid_count": 0,
+      "quarantined_count": 0,
+      "latency_ms": 0.0,
+      "fetch_strategy": null,
+      "error": "Deferred: origin server unreachable (Cloudflare HTTP 522 timeout).",
+      "metadata": {
+        "target_url": "https://sakumas.asastapayment.com/",
+        "bypass_attempted": false
+      }
+    },
+    {
+      "source_id": "src_a",
+      "status": "OK",
+      "valid_count": 1,
+      "quarantined_count": 0,
+      "latency_ms": 0.08,
+      "fetch_strategy": "json_api",
+      "error": null,
+      "metadata": {}
+    },
+    {
+      "source_id": "src_b",
+      "status": "OK",
+      "valid_count": 1,
+      "quarantined_count": 0,
+      "latency_ms": 0.04,
+      "fetch_strategy": "json_api",
+      "error": null,
+      "metadata": {}
+    },
+    {
+      "source_id": "src_c",
+      "status": "OK",
+      "valid_count": 1,
+      "quarantined_count": 0,
+      "latency_ms": 0.03,
+      "fetch_strategy": "json_api",
+      "error": null,
+      "metadata": {}
+    },
+    {
+      "source_id": "src_rogue",
+      "status": "ANOMALY_QUARANTINED",
+      "valid_count": 0,
+      "quarantined_count": 1,
+      "latency_ms": 0.03,
+      "fetch_strategy": "json_api",
+      "error": "All 1 records quarantined",
+      "metadata": {}
+    },
+    {
+      "source_id": "src_crash",
+      "status": "FAILED",
+      "valid_count": 0,
+      "quarantined_count": 0,
+      "latency_ms": 0.0,
+      "fetch_strategy": "html_semantic",
+      "error": "RuntimeError: Simulated HTML structure failure",
+      "metadata": {}
+    }
+  ],
+  "alert_required": true,
+  "alert_sources": [
+    {
+      "source_id": "src_rogue",
+      "status": "ANOMALY_QUARANTINED",
+      "valid_count": 0,
+      "quarantined_count": 1,
+      "latency_ms": 0.03,
+      "fetch_strategy": "json_api",
+      "error": "All 1 records quarantined",
+      "metadata": {}
+    },
+    {
+      "source_id": "src_crash",
+      "status": "FAILED",
+      "valid_count": 0,
+      "quarantined_count": 0,
+      "latency_ms": 0.0,
+      "fetch_strategy": "html_semantic",
+      "error": "RuntimeError: Simulated HTML structure failure",
+      "metadata": {}
+    }
+  ],
+  "historical_coverage": [
+    {
+      "source_id": "src_a",
+      "granularity": "daily",
+      "row_count": 1,
+      "min_date": "2026-12-16",
+      "max_date": "2026-12-16"
+    },
+    {
+      "source_id": "src_b",
+      "granularity": "daily",
+      "row_count": 1,
+      "min_date": "2026-12-16",
+      "max_date": "2026-12-16"
+    },
+    {
+      "source_id": "src_c",
+      "granularity": "daily",
+      "row_count": 1,
+      "min_date": "2026-12-16",
+      "max_date": "2026-12-16"
+    }
+  ],
+  "historical_coverage_notes": [
+    "anekalogam: chart historis /getgoldrate berakhir pada 2026-06-19 (gap pasca Juni 2026 dipertahankan tanpa interpolasi).",
+    "sampoernagold: seri historis sejak 2024-01-16 hanya memuat harga jual 1g (buyback=None, spread=None).",
+    "lakuemas: backfill 1M di-deduplikasi ke daily; backfill 6M/1Y ditandai terpisah sebagai granularity=monthly.",
+    "treasury: benchmark historis 5 tahun harian penuh; baris anomali upstream 2026-05-25 (PRICE_INVERSION) dikarantina."
+  ]
+}
