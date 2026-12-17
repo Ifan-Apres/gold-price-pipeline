@@ -1,12 +1,12 @@
 {
   "price_date": "2026-12-17",
-  "generated_at_utc": "2026-12-17T08:48:01Z",
+  "generated_at_utc": "2026-12-17T14:45:00Z",
   "total_daily_records": 270,
   "digital_gold_benchmark": {
     "highlights": {
       "count": 4,
-      "median_buy_per_gram_idr": 2237500.0,
-      "median_buyback_per_gram_idr": 2141500.0,
+      "median_buy_per_gram_idr": 2235500.0,
+      "median_buyback_per_gram_idr": 2139500.0,
       "lowest_buy": {
         "source_id": "treasury",
         "brand": "PLATFORM_SPOT",
@@ -67,15 +67,15 @@
         "brand": "PLATFORM_SPOT",
         "series": "REGULER",
         "weight_gram": 1.0,
-        "price_per_gram_buy_idr": 2221000.0,
-        "price_per_gram_buyback_idr": 2148000.0,
+        "price_per_gram_buy_idr": 2217000.0,
+        "price_per_gram_buyback_idr": 2144000.0,
         "spread_per_gram_idr": 73000.0,
-        "spread_pct": 3.2868,
+        "spread_pct": 3.2927,
         "prev_date": "2026-12-16",
-        "dod_buy_idr": -5000.0,
-        "dod_buy_pct": -0.22,
-        "dod_buyback_idr": -5000.0,
-        "dod_buyback_pct": -0.23
+        "dod_buy_idr": -9000.0,
+        "dod_buy_pct": -0.4,
+        "dod_buyback_idr": -9000.0,
+        "dod_buyback_pct": -0.42
       },
       {
         "source_id": "pegadaian",
@@ -508,15 +508,15 @@
       "brand": "PLATFORM_SPOT",
       "series": "REGULER",
       "weight_gram": 1.0,
-      "price_per_gram_buy_idr": 2221000.0,
-      "price_per_gram_buyback_idr": 2148000.0,
+      "price_per_gram_buy_idr": 2217000.0,
+      "price_per_gram_buyback_idr": 2144000.0,
       "spread_per_gram_idr": 73000.0,
-      "spread_pct": 3.2868,
+      "spread_pct": 3.2927,
       "prev_date": "2026-12-16",
-      "dod_buy_idr": -5000.0,
-      "dod_buy_pct": -0.22,
-      "dod_buyback_idr": -5000.0,
-      "dod_buyback_pct": -0.23
+      "dod_buy_idr": -9000.0,
+      "dod_buy_pct": -0.4,
+      "dod_buyback_idr": -9000.0,
+      "dod_buyback_pct": -0.42
     },
     {
       "segment": "digital_gold",
@@ -780,7 +780,7 @@
       "status": "OK",
       "valid_count": 70,
       "quarantined_count": 0,
-      "latency_ms": 4813.58,
+      "latency_ms": 3590.99,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -790,7 +790,7 @@
       "status": "OK",
       "valid_count": 113,
       "quarantined_count": 0,
-      "latency_ms": 1180.94,
+      "latency_ms": 1351.24,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -800,7 +800,7 @@
       "status": "OK",
       "valid_count": 20,
       "quarantined_count": 0,
-      "latency_ms": 625.36,
+      "latency_ms": 856.04,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -810,7 +810,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 765.6,
+      "latency_ms": 857.44,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -820,7 +820,7 @@
       "status": "OK",
       "valid_count": 44,
       "quarantined_count": 0,
-      "latency_ms": 3283.51,
+      "latency_ms": 4291.41,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -830,7 +830,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 693.03,
+      "latency_ms": 781.3,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -840,7 +840,7 @@
       "status": "OK",
       "valid_count": 8,
       "quarantined_count": 0,
-      "latency_ms": 1172.97,
+      "latency_ms": 4262.29,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -850,7 +850,7 @@
       "status": "OK",
       "valid_count": 13,
       "quarantined_count": 0,
-      "latency_ms": 1951.25,
+      "latency_ms": 3171.52,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
