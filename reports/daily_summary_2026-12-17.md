@@ -1,7 +1,7 @@
 # Daily Gold Price Competitor Summary — 2026-12-17 (WIB)
 
-- **Generated (UTC):** `2026-12-17T02:37:16Z`
-- **Total Daily Records:** `269`
+- **Generated (UTC):** `2026-12-17T08:48:01Z`
+- **Total Daily Records:** `270`
 - **Alert Status:** `HEALTHY (NO ACTIVE FAILURES)`
 
 ---
@@ -10,70 +10,70 @@
 
 ### Segmen A: Emas Digital / Tabungan (4 item)
 
-- **Median Pasar:** Beli `Rp 2.235.500/g` | Buyback `Rp 2.127.500/g`
+- **Median Pasar:** Beli `Rp 2.237.500/g` | Buyback `Rp 2.141.500/g`
 - **Beli Termurah:** `treasury` (PLATFORM_SPOT / REGULER) — `Rp 2.172.618/g`
-- **Buyback Tertinggi:** `pegadaian` (PLATFORM_SPOT / TABUNGAN_EMAS) — `Rp 2.198.000/g`
-- **Spread/g Tersempit:** `pegadaian` (PLATFORM_SPOT / TABUNGAN_EMAS) — `Rp 69.000/g` (3.04%)
-- **Spread/g Terlebar:** `indogold` (INDOGOLD / TAHUN_2026) — `Rp 146.800/g` (6.46%)
+- **Buyback Tertinggi:** `pegadaian` (PLATFORM_SPOT / TABUNGAN_EMAS) — `Rp 2.181.000/g`
+- **Spread/g Tersempit:** `treasury` (PLATFORM_SPOT / REGULER) — `Rp 71.665/g` (3.30%)
+- **Spread/g Terlebar:** `indogold` (INDOGOLD / TAHUN_2026) — `Rp 130.700/g` (5.77%)
 
 | `source_id` | Brand / Series | Unit | Beli / g | Buyback / g | Spread / g | Spread % |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | `treasury` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.172.618 | Rp 2.100.953 | Rp 71.665 | 3.30% |
-| `lakuemas` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.204.000 | Rp 2.131.000 | Rp 73.000 | 3.31% |
-| `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 0.01g | Rp 2.267.000 | Rp 2.198.000 | Rp 69.000 | 3.04% |
-| `indogold` | INDOGOLD / TAHUN_2026 | 1.0g | Rp 2.270.800 | Rp 2.124.000 | Rp 146.800 | 6.46% |
+| `lakuemas` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.221.000 | Rp 2.148.000 | Rp 73.000 | 3.29% |
+| `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 0.01g | Rp 2.254.000 | Rp 2.181.000 | Rp 73.000 | 3.24% |
+| `indogold` | INDOGOLD / TAHUN_2026 | 1.0g | Rp 2.265.700 | Rp 2.135.000 | Rp 130.700 | 5.77% |
 
 ### Segmen B: Emas Batangan Fisik 1g Reguler (13 item)
 
-- **Median Pasar:** Beli `Rp 2.368.000/g` | Buyback `Rp 2.185.000/g`
-- **Beli Termurah:** `hrtagold` (HRTA / GOLD) — `Rp 2.280.000/g`
+- **Median Pasar:** Beli `Rp 2.356.000/g` | Buyback `Rp 2.173.000/g`
+- **Beli Termurah:** `indogold` (UBS / TAHUN_2026) — `Rp 2.277.000/g`
 - **Buyback Tertinggi:** `sampoernagold` (SAMPOERNA_GOLD / REGULER) — `Rp 2.281.000/g`
 - **Spread/g Tersempit:** `sampoernagold` (SAMPOERNA_GOLD / REGULER) — `Rp 96.000/g` (4.04%)
-- **Spread/g Terlebar:** `galeri24` (ANTAM / REGULER) — `Rp 336.000/g` (13.33%)
+- **Spread/g Terlebar:** `galeri24` (ANTAM / REGULER) — `Rp 322.000/g` (12.91%)
 
 | `source_id` | Brand / Series | Beli / g | Buyback / g | Spread / g | Spread % |
 | :--- | :--- | :---: | :---: | :---: | :---: |
+| `indogold` | UBS / TAHUN_2026 | Rp 2.277.000 | Rp 2.130.000 | Rp 147.000 | 6.46% |
 | `hrtagold` | HRTA / GOLD | Rp 2.280.000 | Rp 2.144.000 | Rp 136.000 | 5.96% |
-| `indogold` | UBS / TAHUN_2026 | Rp 2.282.000 | Rp 2.119.000 | Rp 163.000 | 7.14% |
-| `galeri24` | GALERI_24 / REGULER | Rp 2.346.000 | Rp 2.209.000 | Rp 137.000 | 5.84% |
-| `pegadaian` | GALERI_24 / REGULER | Rp 2.346.000 | - | - | - |
-| `galeri24` | LOTUS_ARCHI / REGULER | Rp 2.354.000 | Rp 2.185.000 | Rp 169.000 | 7.18% |
+| `galeri24` | GALERI_24 / REGULER | Rp 2.333.000 | Rp 2.197.000 | Rp 136.000 | 5.83% |
+| `pegadaian` | GALERI_24 / REGULER | Rp 2.333.000 | - | - | - |
+| `galeri24` | LOTUS_ARCHI / REGULER | Rp 2.354.000 | Rp 2.173.000 | Rp 181.000 | 7.69% |
 | `pegadaian` | LOTUS_ARCHI / REGULER | Rp 2.354.000 | - | - | - |
-| `galeri24` | UBS / REGULER | Rp 2.368.000 | Rp 2.185.000 | Rp 183.000 | 7.73% |
-| `pegadaian` | UBS / REGULER | Rp 2.368.000 | - | - | - |
+| `galeri24` | UBS / REGULER | Rp 2.356.000 | Rp 2.173.000 | Rp 183.000 | 7.77% |
+| `pegadaian` | UBS / REGULER | Rp 2.356.000 | - | - | - |
 | `sampoernagold` | SAMPOERNA_GOLD / REGULER | Rp 2.377.000 | Rp 2.281.000 | Rp 96.000 | 4.04% |
-| `indogold` | ANTAM / TAHUN_2026 | Rp 2.460.000 | Rp 2.215.000 | Rp 245.000 | 9.96% |
-| `anekalogam` | ANTAM / CERTICARD | Rp 2.470.000 | Rp 2.200.000 | Rp 270.000 | 10.93% |
-| `galeri24` | ANTAM / REGULER | Rp 2.521.000 | Rp 2.185.000 | Rp 336.000 | 13.33% |
-| `pegadaian` | ANTAM / REGULER | Rp 2.521.000 | - | - | - |
+| `anekalogam` | ANTAM / CERTICARD | Rp 2.445.000 | Rp 2.150.000 | Rp 295.000 | 12.07% |
+| `indogold` | ANTAM / TAHUN_2026 | Rp 2.461.000 | Rp 2.215.000 | Rp 246.000 | 10.00% |
+| `galeri24` | ANTAM / REGULER | Rp 2.495.000 | Rp 2.173.000 | Rp 322.000 | 12.91% |
+| `pegadaian` | ANTAM / REGULER | Rp 2.495.000 | - | - | - |
 
 ---
 
 ## 2. Komparasi Brand Utama (1g Fisik Reguler)
 
-### Brand `ANTAM` — Median Beli: `Rp 2.495.500/g` | Median Buyback: `Rp 2.200.000/g`
+### Brand `ANTAM` — Median Beli: `Rp 2.478.000/g` | Median Buyback: `Rp 2.173.000/g`
 
 | Distributor (`source_id`) | Series | Beli / g | Selisih vs Median | Buyback / g | Spread / g | Spread % |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `indogold` | TAHUN_2026 | Rp 2.460.000 | -Rp 35.500 (-1.42%) | Rp 2.215.000 | Rp 245.000 | 9.96% |
-| `anekalogam` | CERTICARD | Rp 2.470.000 | -Rp 25.500 (-1.02%) | Rp 2.200.000 | Rp 270.000 | 10.93% |
-| `galeri24` | REGULER | Rp 2.521.000 | +Rp 25.500 (+1.02%) | Rp 2.185.000 | Rp 336.000 | 13.33% |
-| `pegadaian` | REGULER | Rp 2.521.000 | +Rp 25.500 (+1.02%) | - | - | - |
+| `anekalogam` | CERTICARD | Rp 2.445.000 | -Rp 33.000 (-1.33%) | Rp 2.150.000 | Rp 295.000 | 12.07% |
+| `indogold` | TAHUN_2026 | Rp 2.461.000 | -Rp 17.000 (-0.69%) | Rp 2.215.000 | Rp 246.000 | 10.00% |
+| `galeri24` | REGULER | Rp 2.495.000 | +Rp 17.000 (+0.69%) | Rp 2.173.000 | Rp 322.000 | 12.91% |
+| `pegadaian` | REGULER | Rp 2.495.000 | +Rp 17.000 (+0.69%) | - | - | - |
 
-### Brand `UBS` — Median Beli: `Rp 2.368.000/g` | Median Buyback: `Rp 2.152.000/g`
-
-| Distributor (`source_id`) | Series | Beli / g | Selisih vs Median | Buyback / g | Spread / g | Spread % |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `indogold` | TAHUN_2026 | Rp 2.282.000 | -Rp 86.000 (-3.63%) | Rp 2.119.000 | Rp 163.000 | 7.14% |
-| `galeri24` | REGULER | Rp 2.368.000 | Rp 0 (0.00%) | Rp 2.185.000 | Rp 183.000 | 7.73% |
-| `pegadaian` | REGULER | Rp 2.368.000 | Rp 0 (0.00%) | - | - | - |
-
-### Brand `GALERI_24` — Median Beli: `Rp 2.346.000/g` | Median Buyback: `Rp 2.209.000/g`
+### Brand `UBS` — Median Beli: `Rp 2.356.000/g` | Median Buyback: `Rp 2.151.500/g`
 
 | Distributor (`source_id`) | Series | Beli / g | Selisih vs Median | Buyback / g | Spread / g | Spread % |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `galeri24` | REGULER | Rp 2.346.000 | Rp 0 (0.00%) | Rp 2.209.000 | Rp 137.000 | 5.84% |
-| `pegadaian` | REGULER | Rp 2.346.000 | Rp 0 (0.00%) | - | - | - |
+| `indogold` | TAHUN_2026 | Rp 2.277.000 | -Rp 79.000 (-3.35%) | Rp 2.130.000 | Rp 147.000 | 6.46% |
+| `galeri24` | REGULER | Rp 2.356.000 | Rp 0 (0.00%) | Rp 2.173.000 | Rp 183.000 | 7.77% |
+| `pegadaian` | REGULER | Rp 2.356.000 | Rp 0 (0.00%) | - | - | - |
+
+### Brand `GALERI_24` — Median Beli: `Rp 2.333.000/g` | Median Buyback: `Rp 2.197.000/g`
+
+| Distributor (`source_id`) | Series | Beli / g | Selisih vs Median | Buyback / g | Spread / g | Spread % |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| `galeri24` | REGULER | Rp 2.333.000 | Rp 0 (0.00%) | Rp 2.197.000 | Rp 136.000 | 5.83% |
+| `pegadaian` | REGULER | Rp 2.333.000 | Rp 0 (0.00%) | - | - | - |
 
 ---
 
@@ -82,22 +82,22 @@
 | Segmen | `source_id` | Brand / Series | Tgl Pembanding | Beli / g | DoD Beli | Buyback / g | DoD Buyback |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | digital_gold | `treasury` | PLATFORM_SPOT / REGULER | 2026-12-16 | Rp 2.172.618 | -Rp 44.579 (-2.01%) | Rp 2.100.953 | -Rp 43.144 (-2.01%) |
-| digital_gold | `lakuemas` | PLATFORM_SPOT / REGULER | 2026-12-16 | Rp 2.204.000 | -Rp 22.000 (-0.99%) | Rp 2.131.000 | -Rp 22.000 (-1.02%) |
-| digital_gold | `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 2026-12-16 | Rp 2.267.000 | Rp 0 (0.00%) | Rp 2.198.000 | Rp 0 (0.00%) |
-| digital_gold | `indogold` | INDOGOLD / TAHUN_2026 | 2026-12-16 | Rp 2.270.800 | -Rp 1.400 (-0.06%) | Rp 2.124.000 | -Rp 28.000 (-1.30%) |
+| digital_gold | `lakuemas` | PLATFORM_SPOT / REGULER | 2026-12-16 | Rp 2.221.000 | -Rp 5.000 (-0.22%) | Rp 2.148.000 | -Rp 5.000 (-0.23%) |
+| digital_gold | `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 2026-12-16 | Rp 2.254.000 | -Rp 13.000 (-0.57%) | Rp 2.181.000 | -Rp 17.000 (-0.77%) |
+| digital_gold | `indogold` | INDOGOLD / TAHUN_2026 | 2026-12-16 | Rp 2.265.700 | -Rp 6.500 (-0.29%) | Rp 2.135.000 | -Rp 17.000 (-0.79%) |
+| physical_1g_regular | `indogold` | UBS / TAHUN_2026 | 2026-12-16 | Rp 2.277.000 | -Rp 18.000 (-0.78%) | Rp 2.130.000 | -Rp 17.000 (-0.79%) |
 | physical_1g_regular | `hrtagold` | HRTA / GOLD | 2026-12-16 | Rp 2.280.000 | -Rp 17.000 (-0.74%) | Rp 2.144.000 | -Rp 17.000 (-0.79%) |
-| physical_1g_regular | `indogold` | UBS / TAHUN_2026 | 2026-12-16 | Rp 2.282.000 | -Rp 13.000 (-0.57%) | Rp 2.119.000 | -Rp 28.000 (-1.30%) |
-| physical_1g_regular | `galeri24` | GALERI_24 / REGULER | 2026-12-16 | Rp 2.346.000 | +Rp 11.000 (+0.47%) | Rp 2.209.000 | +Rp 10.000 (+0.45%) |
-| physical_1g_regular | `pegadaian` | GALERI_24 / REGULER | 2026-12-16 | Rp 2.346.000 | Rp 0 (0.00%) | - | N/A |
-| physical_1g_regular | `galeri24` | LOTUS_ARCHI / REGULER | 2026-12-16 | Rp 2.354.000 | Rp 0 (0.00%) | Rp 2.185.000 | +Rp 10.000 (+0.46%) |
+| physical_1g_regular | `galeri24` | GALERI_24 / REGULER | 2026-12-16 | Rp 2.333.000 | -Rp 2.000 (-0.09%) | Rp 2.197.000 | -Rp 2.000 (-0.09%) |
+| physical_1g_regular | `pegadaian` | GALERI_24 / REGULER | 2026-12-16 | Rp 2.333.000 | -Rp 13.000 (-0.55%) | - | N/A |
+| physical_1g_regular | `galeri24` | LOTUS_ARCHI / REGULER | 2026-12-16 | Rp 2.354.000 | Rp 0 (0.00%) | Rp 2.173.000 | -Rp 2.000 (-0.09%) |
 | physical_1g_regular | `pegadaian` | LOTUS_ARCHI / REGULER | 2026-12-16 | Rp 2.354.000 | Rp 0 (0.00%) | - | N/A |
-| physical_1g_regular | `galeri24` | UBS / REGULER | 2026-12-16 | Rp 2.368.000 | +Rp 10.000 (+0.42%) | Rp 2.185.000 | +Rp 10.000 (+0.46%) |
-| physical_1g_regular | `pegadaian` | UBS / REGULER | 2026-12-16 | Rp 2.368.000 | Rp 0 (0.00%) | - | N/A |
+| physical_1g_regular | `galeri24` | UBS / REGULER | 2026-12-16 | Rp 2.356.000 | -Rp 2.000 (-0.08%) | Rp 2.173.000 | -Rp 2.000 (-0.09%) |
+| physical_1g_regular | `pegadaian` | UBS / REGULER | 2026-12-16 | Rp 2.356.000 | -Rp 12.000 (-0.51%) | - | N/A |
 | physical_1g_regular | `sampoernagold` | SAMPOERNA_GOLD / REGULER | 2026-12-16 | Rp 2.377.000 | -Rp 24.000 (-1.00%) | Rp 2.281.000 | -Rp 25.000 (-1.08%) |
-| physical_1g_regular | `indogold` | ANTAM / TAHUN_2026 | 2026-12-16 | Rp 2.460.000 | -Rp 24.000 (-0.97%) | Rp 2.215.000 | -Rp 25.000 (-1.12%) |
-| physical_1g_regular | `anekalogam` | ANTAM / CERTICARD | 2026-12-16 | Rp 2.470.000 | +Rp 15.000 (+0.61%) | Rp 2.200.000 | +Rp 30.000 (+1.38%) |
-| physical_1g_regular | `galeri24` | ANTAM / REGULER | 2026-12-16 | Rp 2.521.000 | +Rp 12.000 (+0.48%) | Rp 2.185.000 | +Rp 10.000 (+0.46%) |
-| physical_1g_regular | `pegadaian` | ANTAM / REGULER | 2026-12-16 | Rp 2.521.000 | Rp 0 (0.00%) | - | N/A |
+| physical_1g_regular | `anekalogam` | ANTAM / CERTICARD | 2026-12-16 | Rp 2.445.000 | -Rp 10.000 (-0.41%) | Rp 2.150.000 | -Rp 20.000 (-0.92%) |
+| physical_1g_regular | `indogold` | ANTAM / TAHUN_2026 | 2026-12-16 | Rp 2.461.000 | -Rp 23.000 (-0.93%) | Rp 2.215.000 | -Rp 25.000 (-1.12%) |
+| physical_1g_regular | `galeri24` | ANTAM / REGULER | 2026-12-16 | Rp 2.495.000 | -Rp 14.000 (-0.56%) | Rp 2.173.000 | -Rp 2.000 (-0.09%) |
+| physical_1g_regular | `pegadaian` | ANTAM / REGULER | 2026-12-16 | Rp 2.495.000 | -Rp 26.000 (-1.03%) | - | N/A |
 
 ---
 
@@ -105,14 +105,14 @@
 
 | `source_id` | Status | Valid | Quarantined | Latency (ms) | Strategy | Catatan / Error |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| `pegadaian` | `OK` | 70 | 0 | 4195.16 | `json_api` | - |
-| `galeri24` | `OK` | 112 | 0 | 776.04 | `json_api` | - |
-| `hrtagold` | `OK` | 20 | 0 | 4499.53 | `json_api` | - |
-| `treasury` | `OK` | 1 | 0 | 4325.04 | `json_api` | - |
-| `indogold` | `OK` | 44 | 0 | 9097.38 | `json_api` | - |
-| `lakuemas` | `OK` | 1 | 0 | 609.78 | `html_semantic` | - |
-| `sampoernagold` | `OK` | 8 | 0 | 796.34 | `html_semantic` | - |
-| `anekalogam` | `OK` | 13 | 0 | 1203.37 | `html_semantic` | - |
+| `pegadaian` | `OK` | 70 | 0 | 4813.58 | `json_api` | - |
+| `galeri24` | `OK` | 113 | 0 | 1180.94 | `json_api` | - |
+| `hrtagold` | `OK` | 20 | 0 | 625.36 | `json_api` | - |
+| `treasury` | `OK` | 1 | 0 | 765.60 | `json_api` | - |
+| `indogold` | `OK` | 44 | 0 | 3283.51 | `json_api` | - |
+| `lakuemas` | `OK` | 1 | 0 | 693.03 | `html_semantic` | - |
+| `sampoernagold` | `OK` | 8 | 0 | 1172.97 | `html_semantic` | - |
+| `anekalogam` | `OK` | 13 | 0 | 1951.25 | `html_semantic` | - |
 | `logammulia` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). Antam distributor prices covered via galeri24, pegadaian, indogold, and anekalogam. |
 | `pluang` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). No bypass attempted. |
 | `sakumas` | `DEFERRED_ORIGIN_DOWN` | 0 | 0 | 0.00 | `-` | Deferred: origin server unreachable (Cloudflare HTTP 522 timeout). |
@@ -127,7 +127,7 @@
 | `source_id` | Granularity | Rows | Min Date | Max Date |
 | :--- | :--- | :---: | :---: | :---: |
 | `anekalogam` | `daily` | 722 | 2024-01-03 | 2026-12-17 |
-| `galeri24` | `daily` | 223 | 2026-12-16 | 2026-12-17 |
+| `galeri24` | `daily` | 224 | 2026-12-16 | 2026-12-17 |
 | `hrtagold` | `daily` | 40 | 2026-12-16 | 2026-12-17 |
 | `indogold` | `daily` | 88 | 2026-12-16 | 2026-12-17 |
 | `lakuemas` | `daily` | 28 | 2026-11-16 | 2026-12-17 |
