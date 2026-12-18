@@ -1,6 +1,6 @@
 # Daily Gold Price Competitor Summary — 2026-12-18 (WIB)
 
-- **Generated (UTC):** `2026-12-18T08:41:29Z`
+- **Generated (UTC):** `2026-12-18T14:30:29Z`
 - **Total Daily Records:** `269`
 - **Alert Status:** `HEALTHY (NO ACTIVE FAILURES)`
 
@@ -10,16 +10,16 @@
 
 ### Segmen A: Emas Digital / Tabungan (4 item)
 
-- **Median Pasar:** Beli `Rp 2.236.300/g` | Buyback `Rp 2.137.572/g`
-- **Beli Termurah:** `treasury` (PLATFORM_SPOT / REGULER) — `Rp 2.208.954/g`
+- **Median Pasar:** Beli `Rp 2.234.777/g` | Buyback `Rp 2.135.572/g`
+- **Beli Termurah:** `lakuemas` (PLATFORM_SPOT / REGULER) — `Rp 2.201.000/g`
 - **Buyback Tertinggi:** `pegadaian` (PLATFORM_SPOT / TABUNGAN_EMAS) — `Rp 2.200.000/g`
 - **Spread/g Tersempit:** `treasury` (PLATFORM_SPOT / REGULER) — `Rp 72.811/g` (3.30%)
 - **Spread/g Terlebar:** `indogold` (INDOGOLD / TAHUN_2026) — `Rp 125.600/g` (5.56%)
 
 | `source_id` | Brand / Series | Unit | Beli / g | Buyback / g | Spread / g | Spread % |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| `lakuemas` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.201.000 | Rp 2.128.000 | Rp 73.000 | 3.32% |
 | `treasury` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.208.954 | Rp 2.136.143 | Rp 72.811 | 3.30% |
-| `lakuemas` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.212.000 | Rp 2.139.000 | Rp 73.000 | 3.30% |
 | `indogold` | INDOGOLD / TAHUN_2026 | 1.0g | Rp 2.260.600 | Rp 2.135.000 | Rp 125.600 | 5.56% |
 | `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 0.01g | Rp 2.273.000 | Rp 2.200.000 | Rp 73.000 | 3.21% |
 
@@ -81,8 +81,8 @@
 
 | Segmen | `source_id` | Brand / Series | Tgl Pembanding | Beli / g | DoD Beli | Buyback / g | DoD Buyback |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| digital_gold | `lakuemas` | PLATFORM_SPOT / REGULER | 2026-12-17 | Rp 2.201.000 | -Rp 16.000 (-0.72%) | Rp 2.128.000 | -Rp 16.000 (-0.75%) |
 | digital_gold | `treasury` | PLATFORM_SPOT / REGULER | 2026-12-17 | Rp 2.208.954 | +Rp 36.336 (+1.67%) | Rp 2.136.143 | +Rp 35.190 (+1.67%) |
-| digital_gold | `lakuemas` | PLATFORM_SPOT / REGULER | 2026-12-17 | Rp 2.212.000 | -Rp 5.000 (-0.23%) | Rp 2.139.000 | -Rp 5.000 (-0.23%) |
 | digital_gold | `indogold` | INDOGOLD / TAHUN_2026 | 2026-12-17 | Rp 2.260.600 | -Rp 5.100 (-0.23%) | Rp 2.135.000 | Rp 0 (0.00%) |
 | digital_gold | `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 2026-12-17 | Rp 2.273.000 | +Rp 19.000 (+0.84%) | Rp 2.200.000 | +Rp 19.000 (+0.87%) |
 | physical_1g_regular | `indogold` | UBS / TAHUN_2026 | 2026-12-17 | Rp 2.272.000 | -Rp 5.000 (-0.22%) | Rp 2.130.000 | Rp 0 (0.00%) |
@@ -105,14 +105,14 @@
 
 | `source_id` | Status | Valid | Quarantined | Latency (ms) | Strategy | Catatan / Error |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| `pegadaian` | `OK` | 70 | 0 | 3697.00 | `json_api` | - |
-| `galeri24` | `OK` | 112 | 0 | 1473.91 | `json_api` | - |
-| `hrtagold` | `OK` | 20 | 0 | 672.86 | `json_api` | - |
-| `treasury` | `OK` | 1 | 0 | 1022.21 | `json_api` | - |
-| `indogold` | `OK` | 44 | 0 | 3234.24 | `json_api` | - |
-| `lakuemas` | `OK` | 1 | 0 | 669.16 | `html_semantic` | - |
-| `sampoernagold` | `OK` | 8 | 0 | 1038.40 | `html_semantic` | - |
-| `anekalogam` | `OK` | 13 | 0 | 1854.20 | `html_semantic` | - |
+| `pegadaian` | `OK` | 70 | 0 | 3963.77 | `json_api` | - |
+| `galeri24` | `OK` | 112 | 0 | 3480.85 | `json_api` | - |
+| `hrtagold` | `OK` | 20 | 0 | 821.97 | `json_api` | - |
+| `treasury` | `OK` | 1 | 0 | 1023.09 | `json_api` | - |
+| `indogold` | `OK` | 44 | 0 | 3594.25 | `json_api` | - |
+| `lakuemas` | `OK` | 1 | 0 | 790.34 | `html_semantic` | - |
+| `sampoernagold` | `OK` | 8 | 0 | 1242.07 | `html_semantic` | - |
+| `anekalogam` | `OK` | 13 | 0 | 2480.89 | `html_semantic` | - |
 | `logammulia` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). Antam distributor prices covered via galeri24, pegadaian, indogold, and anekalogam. |
 | `pluang` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). No bypass attempted. |
 | `sakumas` | `DEFERRED_ORIGIN_DOWN` | 0 | 0 | 0.00 | `-` | Deferred: origin server unreachable (Cloudflare HTTP 522 timeout). |
