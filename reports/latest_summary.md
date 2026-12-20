@@ -1,6 +1,6 @@
 # Daily Gold Price Competitor Summary — 2026-12-20 (WIB)
 
-- **Generated (UTC):** `2026-12-20T08:40:55Z`
+- **Generated (UTC):** `2026-12-20T13:56:07Z`
 - **Total Daily Records:** `262`
 - **Alert Status:** `HEALTHY (NO ACTIVE FAILURES)`
 
@@ -103,14 +103,14 @@
 
 | `source_id` | Status | Valid | Quarantined | Latency (ms) | Strategy | Catatan / Error |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| `pegadaian` | `OK` | 64 | 0 | 3475.71 | `json_api` | - |
-| `galeri24` | `OK` | 111 | 0 | 914.82 | `json_api` | - |
-| `hrtagold` | `OK` | 20 | 0 | 769.09 | `json_api` | - |
-| `treasury` | `OK` | 1 | 0 | 880.52 | `json_api` | - |
-| `indogold` | `OK` | 44 | 0 | 3308.46 | `json_api` | - |
-| `lakuemas` | `OK` | 1 | 0 | 722.55 | `html_semantic` | - |
-| `sampoernagold` | `OK` | 8 | 0 | 1118.72 | `html_semantic` | - |
-| `anekalogam` | `OK` | 13 | 0 | 2067.12 | `html_semantic` | - |
+| `pegadaian` | `OK` | 64 | 0 | 3724.88 | `json_api` | - |
+| `galeri24` | `OK` | 111 | 0 | 2037.72 | `json_api` | - |
+| `hrtagold` | `OK` | 20 | 0 | 625.75 | `json_api` | - |
+| `treasury` | `OK` | 1 | 0 | 933.10 | `json_api` | - |
+| `indogold` | `OK` | 44 | 0 | 3382.38 | `json_api` | - |
+| `lakuemas` | `OK` | 1 | 0 | 666.54 | `html_semantic` | - |
+| `sampoernagold` | `OK` | 8 | 0 | 1076.33 | `html_semantic` | - |
+| `anekalogam` | `OK` | 13 | 0 | 1990.00 | `html_semantic` | - |
 | `logammulia` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). Antam distributor prices covered via galeri24, pegadaian, indogold, and anekalogam. |
 | `pluang` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). No bypass attempted. |
 | `sakumas` | `DEFERRED_ORIGIN_DOWN` | 0 | 0 | 0.00 | `-` | Deferred: origin server unreachable (Cloudflare HTTP 522 timeout). |
