@@ -1,6 +1,6 @@
 {
   "price_date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T09:27:12Z",
+  "generated_at_utc": "2026-12-22T15:25:27Z",
   "total_daily_records": 269,
   "digital_gold_benchmark": {
     "highlights": {
@@ -11,10 +11,10 @@
         "source_id": "lakuemas",
         "brand": "PLATFORM_SPOT",
         "series": "REGULER",
-        "price_per_gram_buy_idr": 2168000.0,
-        "price_per_gram_buyback_idr": 2095000.0,
+        "price_per_gram_buy_idr": 2157000.0,
+        "price_per_gram_buyback_idr": 2084000.0,
         "spread_per_gram_idr": 73000.0,
-        "spread_pct": 3.3672
+        "spread_pct": 3.3843
       },
       "highest_buyback": {
         "source_id": "pegadaian",
@@ -51,15 +51,15 @@
         "brand": "PLATFORM_SPOT",
         "series": "REGULER",
         "weight_gram": 1.0,
-        "price_per_gram_buy_idr": 2168000.0,
-        "price_per_gram_buyback_idr": 2095000.0,
+        "price_per_gram_buy_idr": 2157000.0,
+        "price_per_gram_buyback_idr": 2084000.0,
         "spread_per_gram_idr": 73000.0,
-        "spread_pct": 3.3672,
+        "spread_pct": 3.3843,
         "prev_date": "2026-12-21",
-        "dod_buy_idr": -32000.0,
-        "dod_buy_pct": -1.45,
-        "dod_buyback_idr": -32000.0,
-        "dod_buyback_pct": -1.5
+        "dod_buy_idr": -43000.0,
+        "dod_buy_pct": -1.95,
+        "dod_buyback_idr": -43000.0,
+        "dod_buyback_pct": -2.02
       },
       {
         "source_id": "treasury",
@@ -491,15 +491,15 @@
       "brand": "PLATFORM_SPOT",
       "series": "REGULER",
       "weight_gram": 1.0,
-      "price_per_gram_buy_idr": 2168000.0,
-      "price_per_gram_buyback_idr": 2095000.0,
+      "price_per_gram_buy_idr": 2157000.0,
+      "price_per_gram_buyback_idr": 2084000.0,
       "spread_per_gram_idr": 73000.0,
-      "spread_pct": 3.3672,
+      "spread_pct": 3.3843,
       "prev_date": "2026-12-21",
-      "dod_buy_idr": -32000.0,
-      "dod_buy_pct": -1.45,
-      "dod_buyback_idr": -32000.0,
-      "dod_buyback_pct": -1.5
+      "dod_buy_idr": -43000.0,
+      "dod_buy_pct": -1.95,
+      "dod_buyback_idr": -43000.0,
+      "dod_buyback_pct": -2.02
     },
     {
       "segment": "digital_gold",
@@ -780,7 +780,7 @@
       "status": "OK",
       "valid_count": 70,
       "quarantined_count": 0,
-      "latency_ms": 3456.46,
+      "latency_ms": 3838.61,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -790,7 +790,7 @@
       "status": "OK",
       "valid_count": 112,
       "quarantined_count": 0,
-      "latency_ms": 1479.51,
+      "latency_ms": 1033.23,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -800,7 +800,7 @@
       "status": "OK",
       "valid_count": 20,
       "quarantined_count": 0,
-      "latency_ms": 806.63,
+      "latency_ms": 693.87,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -810,7 +810,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 1252.46,
+      "latency_ms": 815.61,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -820,7 +820,7 @@
       "status": "OK",
       "valid_count": 44,
       "quarantined_count": 0,
-      "latency_ms": 3504.29,
+      "latency_ms": 3335.82,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -830,7 +830,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 821.24,
+      "latency_ms": 759.32,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -840,7 +840,7 @@
       "status": "OK",
       "valid_count": 8,
       "quarantined_count": 0,
-      "latency_ms": 1220.61,
+      "latency_ms": 1138.8,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -850,7 +850,7 @@
       "status": "OK",
       "valid_count": 13,
       "quarantined_count": 0,
-      "latency_ms": 2468.82,
+      "latency_ms": 2235.08,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
