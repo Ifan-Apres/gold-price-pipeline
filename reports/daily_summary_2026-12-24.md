@@ -1,6 +1,6 @@
 # Daily Gold Price Competitor Summary — 2026-12-24 (WIB)
 
-- **Generated (UTC):** `2026-12-24T09:14:11Z`
+- **Generated (UTC):** `2026-12-24T15:15:00Z`
 - **Total Daily Records:** `269`
 - **Alert Status:** `HEALTHY (NO ACTIVE FAILURES)`
 
@@ -10,7 +10,7 @@
 
 ### Segmen A: Emas Digital / Tabungan (4 item)
 
-- **Median Pasar:** Beli `Rp 2.222.500/g` | Buyback `Rp 2.118.500/g`
+- **Median Pasar:** Beli `Rp 2.217.000/g` | Buyback `Rp 2.113.000/g`
 - **Beli Termurah:** `treasury` (PLATFORM_SPOT / REGULER) — `Rp 2.152.706/g`
 - **Buyback Tertinggi:** `pegadaian` (PLATFORM_SPOT / TABUNGAN_EMAS) — `Rp 2.177.000/g`
 - **Spread/g Tersempit:** `pegadaian` (PLATFORM_SPOT / TABUNGAN_EMAS) — `Rp 68.000/g` (3.03%)
@@ -19,7 +19,7 @@
 | `source_id` | Brand / Series | Unit | Beli / g | Buyback / g | Spread / g | Spread % |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | `treasury` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.152.706 | Rp 2.081.667 | Rp 71.039 | 3.30% |
-| `lakuemas` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.204.000 | Rp 2.131.000 | Rp 73.000 | 3.31% |
+| `lakuemas` | PLATFORM_SPOT / REGULER | 1.0g | Rp 2.193.000 | Rp 2.120.000 | Rp 73.000 | 3.33% |
 | `indogold` | INDOGOLD / TAHUN_2026 | 1.0g | Rp 2.241.000 | Rp 2.106.000 | Rp 135.000 | 6.02% |
 | `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 0.01g | Rp 2.245.000 | Rp 2.177.000 | Rp 68.000 | 3.03% |
 
@@ -82,7 +82,7 @@
 | Segmen | `source_id` | Brand / Series | Tgl Pembanding | Beli / g | DoD Beli | Buyback / g | DoD Buyback |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | digital_gold | `treasury` | PLATFORM_SPOT / REGULER | 2026-12-23 | Rp 2.152.706 | -Rp 1.100 (-0.05%) | Rp 2.081.667 | -Rp 1.063 (-0.05%) |
-| digital_gold | `lakuemas` | PLATFORM_SPOT / REGULER | 2026-12-23 | Rp 2.204.000 | +Rp 42.000 (+1.94%) | Rp 2.131.000 | +Rp 42.000 (+2.01%) |
+| digital_gold | `lakuemas` | PLATFORM_SPOT / REGULER | 2026-12-23 | Rp 2.193.000 | +Rp 31.000 (+1.43%) | Rp 2.120.000 | +Rp 31.000 (+1.48%) |
 | digital_gold | `indogold` | INDOGOLD / TAHUN_2026 | 2026-12-23 | Rp 2.241.000 | +Rp 9.800 (+0.44%) | Rp 2.106.000 | Rp 0 (0.00%) |
 | digital_gold | `pegadaian` | PLATFORM_SPOT / TABUNGAN_EMAS | 2026-12-23 | Rp 2.245.000 | +Rp 9.000 (+0.40%) | Rp 2.177.000 | +Rp 9.000 (+0.42%) |
 | physical_1g_regular | `indogold` | UBS / TAHUN_2026 | 2026-12-23 | Rp 2.247.000 | +Rp 10.000 (+0.45%) | Rp 2.101.000 | Rp 0 (0.00%) |
@@ -105,14 +105,14 @@
 
 | `source_id` | Status | Valid | Quarantined | Latency (ms) | Strategy | Catatan / Error |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| `pegadaian` | `OK` | 70 | 0 | 3592.30 | `json_api` | - |
-| `galeri24` | `OK` | 112 | 0 | 1902.11 | `json_api` | - |
-| `hrtagold` | `OK` | 20 | 0 | 754.08 | `json_api` | - |
-| `treasury` | `OK` | 1 | 0 | 1365.02 | `json_api` | - |
-| `indogold` | `OK` | 44 | 0 | 3612.61 | `json_api` | - |
-| `lakuemas` | `OK` | 1 | 0 | 775.60 | `html_semantic` | - |
-| `sampoernagold` | `OK` | 8 | 0 | 1212.18 | `html_semantic` | - |
-| `anekalogam` | `OK` | 13 | 0 | 2269.84 | `html_semantic` | - |
+| `pegadaian` | `OK` | 70 | 0 | 3688.97 | `json_api` | - |
+| `galeri24` | `OK` | 112 | 0 | 1215.45 | `json_api` | - |
+| `hrtagold` | `OK` | 20 | 0 | 712.34 | `json_api` | - |
+| `treasury` | `OK` | 1 | 0 | 890.55 | `json_api` | - |
+| `indogold` | `OK` | 44 | 0 | 3371.64 | `json_api` | - |
+| `lakuemas` | `OK` | 1 | 0 | 684.62 | `html_semantic` | - |
+| `sampoernagold` | `OK` | 8 | 0 | 1058.42 | `html_semantic` | - |
+| `anekalogam` | `OK` | 13 | 0 | 1747.71 | `html_semantic` | - |
 | `logammulia` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). Antam distributor prices covered via galeri24, pegadaian, indogold, and anekalogam. |
 | `pluang` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). No bypass attempted. |
 | `sakumas` | `DEFERRED_ORIGIN_DOWN` | 0 | 0 | 0.00 | `-` | Deferred: origin server unreachable (Cloudflare HTTP 522 timeout). |
