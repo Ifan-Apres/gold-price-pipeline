@@ -1,6 +1,6 @@
 {
   "price_date": "2026-12-26",
-  "generated_at_utc": "2026-12-26T08:57:47Z",
+  "generated_at_utc": "2026-12-26T14:33:53Z",
   "total_daily_records": 267,
   "digital_gold_benchmark": {
     "highlights": {
@@ -747,7 +747,7 @@
       "status": "OK",
       "valid_count": 70,
       "quarantined_count": 0,
-      "latency_ms": 3185.23,
+      "latency_ms": 3646.22,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -757,7 +757,7 @@
       "status": "OK",
       "valid_count": 111,
       "quarantined_count": 0,
-      "latency_ms": 989.71,
+      "latency_ms": 1252.22,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -767,7 +767,7 @@
       "status": "OK",
       "valid_count": 20,
       "quarantined_count": 0,
-      "latency_ms": 685.27,
+      "latency_ms": 824.49,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -777,7 +777,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3256.65,
+      "latency_ms": 3212.67,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
@@ -787,7 +787,7 @@
       "status": "OK",
       "valid_count": 44,
       "quarantined_count": 0,
-      "latency_ms": 3166.67,
+      "latency_ms": 3476.48,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -797,7 +797,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 615.14,
+      "latency_ms": 775.08,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -807,7 +807,7 @@
       "status": "OK",
       "valid_count": 8,
       "quarantined_count": 0,
-      "latency_ms": 967.73,
+      "latency_ms": 1235.93,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -817,7 +817,7 @@
       "status": "OK",
       "valid_count": 13,
       "quarantined_count": 0,
-      "latency_ms": 2188.64,
+      "latency_ms": 2092.95,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -869,7 +869,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3256.65,
+      "latency_ms": 3212.67,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
