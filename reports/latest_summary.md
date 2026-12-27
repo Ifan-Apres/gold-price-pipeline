@@ -1,6 +1,6 @@
 # Daily Gold Price Competitor Summary — 2026-12-27 (WIB)
 
-- **Generated (UTC):** `2026-12-27T09:19:20Z`
+- **Generated (UTC):** `2026-12-27T14:57:02Z`
 - **Total Daily Records:** `267`
 - **Alert Status:** `ACTION REQUIRED`
 
@@ -103,14 +103,14 @@
 
 | `source_id` | Status | Valid | Quarantined | Latency (ms) | Strategy | Catatan / Error |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| `pegadaian` | `OK` | 70 | 0 | 4961.88 | `json_api` | - |
-| `galeri24` | `OK` | 111 | 0 | 630.61 | `json_api` | - |
-| `hrtagold` | `OK` | 20 | 0 | 811.57 | `json_api` | - |
-| `treasury` | `FAILED` | 0 | 0 | 3111.52 | `json_api` | ConnectError: [Errno -2] Name or service not known |
-| `indogold` | `OK` | 44 | 0 | 3471.30 | `json_api` | - |
-| `lakuemas` | `OK` | 1 | 0 | 787.88 | `html_semantic` | - |
-| `sampoernagold` | `OK` | 8 | 0 | 1235.54 | `html_semantic` | - |
-| `anekalogam` | `OK` | 13 | 0 | 2065.55 | `html_semantic` | - |
+| `pegadaian` | `OK` | 70 | 0 | 3399.75 | `json_api` | - |
+| `galeri24` | `OK` | 111 | 0 | 1308.52 | `json_api` | - |
+| `hrtagold` | `OK` | 20 | 0 | 777.08 | `json_api` | - |
+| `treasury` | `FAILED` | 0 | 0 | 3239.48 | `json_api` | ConnectError: [Errno -2] Name or service not known |
+| `indogold` | `OK` | 44 | 0 | 3399.46 | `json_api` | - |
+| `lakuemas` | `OK` | 1 | 0 | 731.82 | `html_semantic` | - |
+| `sampoernagold` | `OK` | 8 | 0 | 1189.94 | `html_semantic` | - |
+| `anekalogam` | `OK` | 13 | 0 | 2299.06 | `html_semantic` | - |
 | `logammulia` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). Antam distributor prices covered via galeri24, pegadaian, indogold, and anekalogam. |
 | `pluang` | `DISABLED_WAF_BLOCKED` | 0 | 0 | 0.00 | `-` | Blocked by Akamai Edge WAF (HTTP 403 Access Denied). No bypass attempted. |
 | `sakumas` | `DEFERRED_ORIGIN_DOWN` | 0 | 0 | 0.00 | `-` | Deferred: origin server unreachable (Cloudflare HTTP 522 timeout). |
