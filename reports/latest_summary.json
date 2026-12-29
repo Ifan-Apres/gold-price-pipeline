@@ -1,6 +1,6 @@
 {
   "price_date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T09:55:47Z",
+  "generated_at_utc": "2026-12-29T16:05:26Z",
   "total_daily_records": 268,
   "digital_gold_benchmark": {
     "highlights": {
@@ -11,10 +11,10 @@
         "source_id": "lakuemas",
         "brand": "PLATFORM_SPOT",
         "series": "REGULER",
-        "price_per_gram_buy_idr": 2185000.0,
-        "price_per_gram_buyback_idr": 2112000.0,
+        "price_per_gram_buy_idr": 2171000.0,
+        "price_per_gram_buyback_idr": 2098000.0,
         "spread_per_gram_idr": 73000.0,
-        "spread_pct": 3.341
+        "spread_pct": 3.3625
       },
       "highest_buyback": {
         "source_id": "pegadaian",
@@ -51,15 +51,15 @@
         "brand": "PLATFORM_SPOT",
         "series": "REGULER",
         "weight_gram": 1.0,
-        "price_per_gram_buy_idr": 2185000.0,
-        "price_per_gram_buyback_idr": 2112000.0,
+        "price_per_gram_buy_idr": 2171000.0,
+        "price_per_gram_buyback_idr": 2098000.0,
         "spread_per_gram_idr": 73000.0,
-        "spread_pct": 3.341,
+        "spread_pct": 3.3625,
         "prev_date": "2026-12-28",
-        "dod_buy_idr": 11000.0,
-        "dod_buy_pct": 0.51,
-        "dod_buyback_idr": 11000.0,
-        "dod_buyback_pct": 0.52
+        "dod_buy_idr": -3000.0,
+        "dod_buy_pct": -0.14,
+        "dod_buyback_idr": -3000.0,
+        "dod_buyback_pct": -0.14
       },
       {
         "source_id": "pegadaian",
@@ -475,15 +475,15 @@
       "brand": "PLATFORM_SPOT",
       "series": "REGULER",
       "weight_gram": 1.0,
-      "price_per_gram_buy_idr": 2185000.0,
-      "price_per_gram_buyback_idr": 2112000.0,
+      "price_per_gram_buy_idr": 2171000.0,
+      "price_per_gram_buyback_idr": 2098000.0,
       "spread_per_gram_idr": 73000.0,
-      "spread_pct": 3.341,
+      "spread_pct": 3.3625,
       "prev_date": "2026-12-28",
-      "dod_buy_idr": 11000.0,
-      "dod_buy_pct": 0.51,
-      "dod_buyback_idr": 11000.0,
-      "dod_buyback_pct": 0.52
+      "dod_buy_idr": -3000.0,
+      "dod_buy_pct": -0.14,
+      "dod_buyback_idr": -3000.0,
+      "dod_buyback_pct": -0.14
     },
     {
       "segment": "digital_gold",
@@ -747,7 +747,7 @@
       "status": "OK",
       "valid_count": 70,
       "quarantined_count": 0,
-      "latency_ms": 3485.79,
+      "latency_ms": 4109.06,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -757,7 +757,7 @@
       "status": "OK",
       "valid_count": 112,
       "quarantined_count": 0,
-      "latency_ms": 1235.47,
+      "latency_ms": 767.28,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -767,7 +767,7 @@
       "status": "OK",
       "valid_count": 20,
       "quarantined_count": 0,
-      "latency_ms": 663.23,
+      "latency_ms": 750.82,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -777,7 +777,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3311.6,
+      "latency_ms": 3274.24,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
@@ -787,7 +787,7 @@
       "status": "OK",
       "valid_count": 44,
       "quarantined_count": 0,
-      "latency_ms": 3097.72,
+      "latency_ms": 3478.19,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -797,7 +797,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 611.72,
+      "latency_ms": 783.1,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -807,7 +807,7 @@
       "status": "OK",
       "valid_count": 8,
       "quarantined_count": 0,
-      "latency_ms": 1343.44,
+      "latency_ms": 1205.16,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -817,7 +817,7 @@
       "status": "OK",
       "valid_count": 13,
       "quarantined_count": 0,
-      "latency_ms": 1848.22,
+      "latency_ms": 2035.99,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -869,7 +869,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3311.6,
+      "latency_ms": 3274.24,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
