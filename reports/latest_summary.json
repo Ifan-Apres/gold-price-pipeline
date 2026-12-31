@@ -1,6 +1,6 @@
 {
   "price_date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T09:47:38Z",
+  "generated_at_utc": "2026-12-31T15:53:08Z",
   "total_daily_records": 268,
   "digital_gold_benchmark": {
     "highlights": {
@@ -11,10 +11,10 @@
         "source_id": "lakuemas",
         "brand": "PLATFORM_SPOT",
         "series": "REGULER",
-        "price_per_gram_buy_idr": 2167000.0,
-        "price_per_gram_buyback_idr": 2094000.0,
+        "price_per_gram_buy_idr": 2159000.0,
+        "price_per_gram_buyback_idr": 2086000.0,
         "spread_per_gram_idr": 73000.0,
-        "spread_pct": 3.3687
+        "spread_pct": 3.3812
       },
       "highest_buyback": {
         "source_id": "pegadaian",
@@ -51,15 +51,15 @@
         "brand": "PLATFORM_SPOT",
         "series": "REGULER",
         "weight_gram": 1.0,
-        "price_per_gram_buy_idr": 2167000.0,
-        "price_per_gram_buyback_idr": 2094000.0,
+        "price_per_gram_buy_idr": 2159000.0,
+        "price_per_gram_buyback_idr": 2086000.0,
         "spread_per_gram_idr": 73000.0,
-        "spread_pct": 3.3687,
+        "spread_pct": 3.3812,
         "prev_date": "2026-12-30",
-        "dod_buy_idr": 25000.0,
-        "dod_buy_pct": 1.17,
-        "dod_buyback_idr": 25000.0,
-        "dod_buyback_pct": 1.21
+        "dod_buy_idr": 17000.0,
+        "dod_buy_pct": 0.79,
+        "dod_buyback_idr": 17000.0,
+        "dod_buyback_pct": 0.82
       },
       {
         "source_id": "pegadaian",
@@ -98,7 +98,7 @@
   "physical_1g_benchmark": {
     "highlights": {
       "count": 13,
-      "median_buy_per_gram_idr": 2331000.0,
+      "median_buy_per_gram_idr": 2333000.0,
       "median_buyback_per_gram_idr": 2143000.0,
       "lowest_buy": {
         "source_id": "hrtagold",
@@ -113,10 +113,10 @@
         "source_id": "sampoernagold",
         "brand": "SAMPOERNA_GOLD",
         "series": "REGULER",
-        "price_per_gram_buy_idr": 2331000.0,
-        "price_per_gram_buyback_idr": 2188000.0,
-        "spread_per_gram_idr": 143000.0,
-        "spread_pct": 6.1347
+        "price_per_gram_buy_idr": 2344000.0,
+        "price_per_gram_buyback_idr": 2214000.0,
+        "spread_per_gram_idr": 130000.0,
+        "spread_pct": 5.5461
       },
       "narrowest_spread_per_gram": {
         "source_id": "hrtagold",
@@ -235,22 +235,6 @@
         "dod_buyback_pct": null
       },
       {
-        "source_id": "sampoernagold",
-        "product_type": "physical_bar",
-        "brand": "SAMPOERNA_GOLD",
-        "series": "REGULER",
-        "weight_gram": 1.0,
-        "price_per_gram_buy_idr": 2331000.0,
-        "price_per_gram_buyback_idr": 2188000.0,
-        "spread_per_gram_idr": 143000.0,
-        "spread_pct": 6.1347,
-        "prev_date": "2026-12-30",
-        "dod_buy_idr": -2000.0,
-        "dod_buy_pct": -0.09,
-        "dod_buyback_idr": -7000.0,
-        "dod_buyback_pct": -0.32
-      },
-      {
         "source_id": "galeri24",
         "product_type": "physical_bar",
         "brand": "LOTUS_ARCHI",
@@ -281,6 +265,22 @@
         "dod_buy_pct": 0.0,
         "dod_buyback_idr": null,
         "dod_buyback_pct": null
+      },
+      {
+        "source_id": "sampoernagold",
+        "product_type": "physical_bar",
+        "brand": "SAMPOERNA_GOLD",
+        "series": "REGULER",
+        "weight_gram": 1.0,
+        "price_per_gram_buy_idr": 2344000.0,
+        "price_per_gram_buyback_idr": 2214000.0,
+        "spread_per_gram_idr": 130000.0,
+        "spread_pct": 5.5461,
+        "prev_date": "2026-12-30",
+        "dod_buy_idr": 11000.0,
+        "dod_buy_pct": 0.47,
+        "dod_buyback_idr": 19000.0,
+        "dod_buyback_pct": 0.87
       },
       {
         "source_id": "indogold",
@@ -475,15 +475,15 @@
       "brand": "PLATFORM_SPOT",
       "series": "REGULER",
       "weight_gram": 1.0,
-      "price_per_gram_buy_idr": 2167000.0,
-      "price_per_gram_buyback_idr": 2094000.0,
+      "price_per_gram_buy_idr": 2159000.0,
+      "price_per_gram_buyback_idr": 2086000.0,
       "spread_per_gram_idr": 73000.0,
-      "spread_pct": 3.3687,
+      "spread_pct": 3.3812,
       "prev_date": "2026-12-30",
-      "dod_buy_idr": 25000.0,
-      "dod_buy_pct": 1.17,
-      "dod_buyback_idr": 25000.0,
-      "dod_buyback_pct": 1.21
+      "dod_buy_idr": 17000.0,
+      "dod_buy_pct": 0.79,
+      "dod_buyback_idr": 17000.0,
+      "dod_buyback_pct": 0.82
     },
     {
       "segment": "digital_gold",
@@ -623,23 +623,6 @@
     },
     {
       "segment": "physical_1g_regular",
-      "source_id": "sampoernagold",
-      "product_type": "physical_bar",
-      "brand": "SAMPOERNA_GOLD",
-      "series": "REGULER",
-      "weight_gram": 1.0,
-      "price_per_gram_buy_idr": 2331000.0,
-      "price_per_gram_buyback_idr": 2188000.0,
-      "spread_per_gram_idr": 143000.0,
-      "spread_pct": 6.1347,
-      "prev_date": "2026-12-30",
-      "dod_buy_idr": -2000.0,
-      "dod_buy_pct": -0.09,
-      "dod_buyback_idr": -7000.0,
-      "dod_buyback_pct": -0.32
-    },
-    {
-      "segment": "physical_1g_regular",
       "source_id": "galeri24",
       "product_type": "physical_bar",
       "brand": "LOTUS_ARCHI",
@@ -671,6 +654,23 @@
       "dod_buy_pct": 0.0,
       "dod_buyback_idr": null,
       "dod_buyback_pct": null
+    },
+    {
+      "segment": "physical_1g_regular",
+      "source_id": "sampoernagold",
+      "product_type": "physical_bar",
+      "brand": "SAMPOERNA_GOLD",
+      "series": "REGULER",
+      "weight_gram": 1.0,
+      "price_per_gram_buy_idr": 2344000.0,
+      "price_per_gram_buyback_idr": 2214000.0,
+      "spread_per_gram_idr": 130000.0,
+      "spread_pct": 5.5461,
+      "prev_date": "2026-12-30",
+      "dod_buy_idr": 11000.0,
+      "dod_buy_pct": 0.47,
+      "dod_buyback_idr": 19000.0,
+      "dod_buyback_pct": 0.87
     },
     {
       "segment": "physical_1g_regular",
@@ -747,7 +747,7 @@
       "status": "OK",
       "valid_count": 70,
       "quarantined_count": 0,
-      "latency_ms": 3446.19,
+      "latency_ms": 3203.61,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -757,7 +757,7 @@
       "status": "OK",
       "valid_count": 112,
       "quarantined_count": 0,
-      "latency_ms": 1766.24,
+      "latency_ms": 1127.69,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -767,7 +767,7 @@
       "status": "OK",
       "valid_count": 20,
       "quarantined_count": 0,
-      "latency_ms": 789.55,
+      "latency_ms": 771.39,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -777,7 +777,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3145.21,
+      "latency_ms": 3203.51,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
@@ -787,7 +787,7 @@
       "status": "OK",
       "valid_count": 44,
       "quarantined_count": 0,
-      "latency_ms": 3566.74,
+      "latency_ms": 3306.01,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -797,7 +797,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 732.0,
+      "latency_ms": 666.82,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -807,7 +807,7 @@
       "status": "OK",
       "valid_count": 8,
       "quarantined_count": 0,
-      "latency_ms": 1151.89,
+      "latency_ms": 1053.92,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -817,7 +817,7 @@
       "status": "OK",
       "valid_count": 13,
       "quarantined_count": 0,
-      "latency_ms": 2022.24,
+      "latency_ms": 1633.6,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -869,7 +869,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3145.21,
+      "latency_ms": 3203.51,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
