@@ -1,7 +1,7 @@
 {
-  "price_date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T16:13:48Z",
-  "total_daily_records": 268,
+  "price_date": "2027-01-02",
+  "generated_at_utc": "2027-01-02T09:31:06Z",
+  "total_daily_records": 267,
   "digital_gold_benchmark": {
     "highlights": {
       "count": 3,
@@ -55,11 +55,11 @@
         "price_per_gram_buyback_idr": 2100000.0,
         "spread_per_gram_idr": 73000.0,
         "spread_pct": 3.3594,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 14000.0,
-        "dod_buy_pct": 0.65,
-        "dod_buyback_idr": 14000.0,
-        "dod_buyback_pct": 0.67
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       },
       {
         "source_id": "pegadaian",
@@ -71,11 +71,11 @@
         "price_per_gram_buyback_idr": 2172000.0,
         "spread_per_gram_idr": 68000.0,
         "spread_pct": 3.0357,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 16000.0,
-        "dod_buy_pct": 0.72,
-        "dod_buyback_idr": 15000.0,
-        "dod_buyback_pct": 0.7
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       },
       {
         "source_id": "indogold",
@@ -87,17 +87,17 @@
         "price_per_gram_buyback_idr": 2115000.0,
         "spread_per_gram_idr": 133700.0,
         "spread_pct": 5.9457,
-        "prev_date": null,
-        "dod_buy_idr": null,
-        "dod_buy_pct": null,
-        "dod_buyback_idr": null,
-        "dod_buyback_pct": null
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       }
     ]
   },
   "physical_1g_benchmark": {
     "highlights": {
-      "count": 11,
+      "count": 12,
       "median_buy_per_gram_idr": 2341000.0,
       "median_buyback_per_gram_idr": 2158000.0,
       "lowest_buy": {
@@ -148,11 +148,11 @@
         "price_per_gram_buyback_idr": 2128000.0,
         "spread_per_gram_idr": 130000.0,
         "spread_pct": 5.7573,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 15000.0,
-        "dod_buy_pct": 0.67,
-        "dod_buyback_idr": 15000.0,
-        "dod_buyback_pct": 0.71
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       },
       {
         "source_id": "galeri24",
@@ -164,11 +164,11 @@
         "price_per_gram_buyback_idr": 2181000.0,
         "spread_per_gram_idr": 137000.0,
         "spread_pct": 5.9103,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 16000.0,
-        "dod_buy_pct": 0.7,
-        "dod_buyback_idr": 14000.0,
-        "dod_buyback_pct": 0.65
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       },
       {
         "source_id": "pegadaian",
@@ -180,9 +180,9 @@
         "price_per_gram_buyback_idr": null,
         "spread_per_gram_idr": null,
         "spread_pct": null,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 16000.0,
-        "dod_buy_pct": 0.7,
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
         "dod_buyback_idr": null,
         "dod_buyback_pct": null
       },
@@ -196,11 +196,11 @@
         "price_per_gram_buyback_idr": 2158000.0,
         "spread_per_gram_idr": 175000.0,
         "spread_pct": 7.5011,
-        "prev_date": "2026-12-31",
+        "prev_date": "2027-01-01",
         "dod_buy_idr": 0.0,
         "dod_buy_pct": 0.0,
-        "dod_buyback_idr": 15000.0,
-        "dod_buyback_pct": 0.7
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       },
       {
         "source_id": "pegadaian",
@@ -212,7 +212,7 @@
         "price_per_gram_buyback_idr": null,
         "spread_per_gram_idr": null,
         "spread_pct": null,
-        "prev_date": "2026-12-31",
+        "prev_date": "2027-01-01",
         "dod_buy_idr": 0.0,
         "dod_buy_pct": 0.0,
         "dod_buyback_idr": null,
@@ -228,11 +228,11 @@
         "price_per_gram_buyback_idr": 2158000.0,
         "spread_per_gram_idr": 183000.0,
         "spread_pct": 7.8172,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 17000.0,
-        "dod_buy_pct": 0.73,
-        "dod_buyback_idr": 15000.0,
-        "dod_buyback_pct": 0.7
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       },
       {
         "source_id": "pegadaian",
@@ -244,9 +244,9 @@
         "price_per_gram_buyback_idr": null,
         "spread_per_gram_idr": null,
         "spread_pct": null,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 17000.0,
-        "dod_buy_pct": 0.73,
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
         "dod_buyback_idr": null,
         "dod_buyback_pct": null
       },
@@ -260,9 +260,25 @@
         "price_per_gram_buyback_idr": 2218000.0,
         "spread_per_gram_idr": 128000.0,
         "spread_pct": 5.4561,
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
+      },
+      {
+        "source_id": "indogold",
+        "product_type": "physical_bar",
+        "brand": "ANTAM",
+        "series": "TAHUN_2026",
+        "weight_gram": 1.0,
+        "price_per_gram_buy_idr": 2418000.0,
+        "price_per_gram_buyback_idr": 2174000.0,
+        "spread_per_gram_idr": 244000.0,
+        "spread_pct": 10.091,
         "prev_date": "2026-12-31",
         "dod_buy_idr": 2000.0,
-        "dod_buy_pct": 0.09,
+        "dod_buy_pct": 0.08,
         "dod_buyback_idr": 4000.0,
         "dod_buyback_pct": 0.18
       },
@@ -272,13 +288,13 @@
         "brand": "ANTAM",
         "series": "CERTICARD",
         "weight_gram": 1.0,
-        "price_per_gram_buy_idr": 2430000.0,
+        "price_per_gram_buy_idr": 2425000.0,
         "price_per_gram_buyback_idr": 2150000.0,
-        "spread_per_gram_idr": 280000.0,
-        "spread_pct": 11.5226,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 0.0,
-        "dod_buy_pct": 0.0,
+        "spread_per_gram_idr": 275000.0,
+        "spread_pct": 11.3402,
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": -5000.0,
+        "dod_buy_pct": -0.21,
         "dod_buyback_idr": 0.0,
         "dod_buyback_pct": 0.0
       },
@@ -292,11 +308,11 @@
         "price_per_gram_buyback_idr": 2158000.0,
         "spread_per_gram_idr": 306000.0,
         "spread_pct": 12.4188,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 15000.0,
-        "dod_buy_pct": 0.61,
-        "dod_buyback_idr": 15000.0,
-        "dod_buyback_pct": 0.7
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
+        "dod_buyback_idr": 0.0,
+        "dod_buyback_pct": 0.0
       },
       {
         "source_id": "pegadaian",
@@ -308,9 +324,9 @@
         "price_per_gram_buyback_idr": null,
         "spread_per_gram_idr": null,
         "spread_pct": null,
-        "prev_date": "2026-12-31",
-        "dod_buy_idr": 15000.0,
-        "dod_buy_pct": 0.61,
+        "prev_date": "2027-01-01",
+        "dod_buy_idr": 0.0,
+        "dod_buy_pct": 0.0,
         "dod_buyback_idr": null,
         "dod_buyback_pct": null
       }
@@ -318,19 +334,30 @@
   },
   "brand_comparison": {
     "ANTAM": {
-      "brand_median_buy_per_gram_idr": 2464000.0,
-      "brand_median_buyback_per_gram_idr": 2154000.0,
+      "brand_median_buy_per_gram_idr": 2444500.0,
+      "brand_median_buyback_per_gram_idr": 2158000.0,
       "distributors": [
+        {
+          "source_id": "indogold",
+          "brand": "ANTAM",
+          "series": "TAHUN_2026",
+          "price_per_gram_buy_idr": 2418000.0,
+          "price_per_gram_buyback_idr": 2174000.0,
+          "spread_per_gram_idr": 244000.0,
+          "spread_pct": 10.091,
+          "diff_vs_median_buy_idr": -26500.0,
+          "diff_vs_median_buy_pct": -1.08
+        },
         {
           "source_id": "anekalogam",
           "brand": "ANTAM",
           "series": "CERTICARD",
-          "price_per_gram_buy_idr": 2430000.0,
+          "price_per_gram_buy_idr": 2425000.0,
           "price_per_gram_buyback_idr": 2150000.0,
-          "spread_per_gram_idr": 280000.0,
-          "spread_pct": 11.5226,
-          "diff_vs_median_buy_idr": -34000.0,
-          "diff_vs_median_buy_pct": -1.38
+          "spread_per_gram_idr": 275000.0,
+          "spread_pct": 11.3402,
+          "diff_vs_median_buy_idr": -19500.0,
+          "diff_vs_median_buy_pct": -0.8
         },
         {
           "source_id": "galeri24",
@@ -340,8 +367,8 @@
           "price_per_gram_buyback_idr": 2158000.0,
           "spread_per_gram_idr": 306000.0,
           "spread_pct": 12.4188,
-          "diff_vs_median_buy_idr": 0.0,
-          "diff_vs_median_buy_pct": 0.0
+          "diff_vs_median_buy_idr": 19500.0,
+          "diff_vs_median_buy_pct": 0.8
         },
         {
           "source_id": "pegadaian",
@@ -351,8 +378,8 @@
           "price_per_gram_buyback_idr": null,
           "spread_per_gram_idr": null,
           "spread_pct": null,
-          "diff_vs_median_buy_idr": 0.0,
-          "diff_vs_median_buy_pct": 0.0
+          "diff_vs_median_buy_idr": 19500.0,
+          "diff_vs_median_buy_pct": 0.8
         }
       ]
     },
@@ -425,11 +452,11 @@
       "price_per_gram_buyback_idr": 2100000.0,
       "spread_per_gram_idr": 73000.0,
       "spread_pct": 3.3594,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 14000.0,
-      "dod_buy_pct": 0.65,
-      "dod_buyback_idr": 14000.0,
-      "dod_buyback_pct": 0.67
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "digital_gold",
@@ -442,11 +469,11 @@
       "price_per_gram_buyback_idr": 2172000.0,
       "spread_per_gram_idr": 68000.0,
       "spread_pct": 3.0357,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 16000.0,
-      "dod_buy_pct": 0.72,
-      "dod_buyback_idr": 15000.0,
-      "dod_buyback_pct": 0.7
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "digital_gold",
@@ -459,11 +486,11 @@
       "price_per_gram_buyback_idr": 2115000.0,
       "spread_per_gram_idr": 133700.0,
       "spread_pct": 5.9457,
-      "prev_date": null,
-      "dod_buy_idr": null,
-      "dod_buy_pct": null,
-      "dod_buyback_idr": null,
-      "dod_buyback_pct": null
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "physical_1g_regular",
@@ -476,11 +503,11 @@
       "price_per_gram_buyback_idr": 2128000.0,
       "spread_per_gram_idr": 130000.0,
       "spread_pct": 5.7573,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 15000.0,
-      "dod_buy_pct": 0.67,
-      "dod_buyback_idr": 15000.0,
-      "dod_buyback_pct": 0.71
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "physical_1g_regular",
@@ -493,11 +520,11 @@
       "price_per_gram_buyback_idr": 2181000.0,
       "spread_per_gram_idr": 137000.0,
       "spread_pct": 5.9103,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 16000.0,
-      "dod_buy_pct": 0.7,
-      "dod_buyback_idr": 14000.0,
-      "dod_buyback_pct": 0.65
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "physical_1g_regular",
@@ -510,9 +537,9 @@
       "price_per_gram_buyback_idr": null,
       "spread_per_gram_idr": null,
       "spread_pct": null,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 16000.0,
-      "dod_buy_pct": 0.7,
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
       "dod_buyback_idr": null,
       "dod_buyback_pct": null
     },
@@ -527,11 +554,11 @@
       "price_per_gram_buyback_idr": 2158000.0,
       "spread_per_gram_idr": 175000.0,
       "spread_pct": 7.5011,
-      "prev_date": "2026-12-31",
+      "prev_date": "2027-01-01",
       "dod_buy_idr": 0.0,
       "dod_buy_pct": 0.0,
-      "dod_buyback_idr": 15000.0,
-      "dod_buyback_pct": 0.7
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "physical_1g_regular",
@@ -544,7 +571,7 @@
       "price_per_gram_buyback_idr": null,
       "spread_per_gram_idr": null,
       "spread_pct": null,
-      "prev_date": "2026-12-31",
+      "prev_date": "2027-01-01",
       "dod_buy_idr": 0.0,
       "dod_buy_pct": 0.0,
       "dod_buyback_idr": null,
@@ -561,11 +588,11 @@
       "price_per_gram_buyback_idr": 2158000.0,
       "spread_per_gram_idr": 183000.0,
       "spread_pct": 7.8172,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 17000.0,
-      "dod_buy_pct": 0.73,
-      "dod_buyback_idr": 15000.0,
-      "dod_buyback_pct": 0.7
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "physical_1g_regular",
@@ -578,9 +605,9 @@
       "price_per_gram_buyback_idr": null,
       "spread_per_gram_idr": null,
       "spread_pct": null,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 17000.0,
-      "dod_buy_pct": 0.73,
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
       "dod_buyback_idr": null,
       "dod_buyback_pct": null
     },
@@ -595,9 +622,26 @@
       "price_per_gram_buyback_idr": 2218000.0,
       "spread_per_gram_idr": 128000.0,
       "spread_pct": 5.4561,
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
+    },
+    {
+      "segment": "physical_1g_regular",
+      "source_id": "indogold",
+      "product_type": "physical_bar",
+      "brand": "ANTAM",
+      "series": "TAHUN_2026",
+      "weight_gram": 1.0,
+      "price_per_gram_buy_idr": 2418000.0,
+      "price_per_gram_buyback_idr": 2174000.0,
+      "spread_per_gram_idr": 244000.0,
+      "spread_pct": 10.091,
       "prev_date": "2026-12-31",
       "dod_buy_idr": 2000.0,
-      "dod_buy_pct": 0.09,
+      "dod_buy_pct": 0.08,
       "dod_buyback_idr": 4000.0,
       "dod_buyback_pct": 0.18
     },
@@ -608,13 +652,13 @@
       "brand": "ANTAM",
       "series": "CERTICARD",
       "weight_gram": 1.0,
-      "price_per_gram_buy_idr": 2430000.0,
+      "price_per_gram_buy_idr": 2425000.0,
       "price_per_gram_buyback_idr": 2150000.0,
-      "spread_per_gram_idr": 280000.0,
-      "spread_pct": 11.5226,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 0.0,
-      "dod_buy_pct": 0.0,
+      "spread_per_gram_idr": 275000.0,
+      "spread_pct": 11.3402,
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": -5000.0,
+      "dod_buy_pct": -0.21,
       "dod_buyback_idr": 0.0,
       "dod_buyback_pct": 0.0
     },
@@ -629,11 +673,11 @@
       "price_per_gram_buyback_idr": 2158000.0,
       "spread_per_gram_idr": 306000.0,
       "spread_pct": 12.4188,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 15000.0,
-      "dod_buy_pct": 0.61,
-      "dod_buyback_idr": 15000.0,
-      "dod_buyback_pct": 0.7
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
+      "dod_buyback_idr": 0.0,
+      "dod_buyback_pct": 0.0
     },
     {
       "segment": "physical_1g_regular",
@@ -646,9 +690,9 @@
       "price_per_gram_buyback_idr": null,
       "spread_per_gram_idr": null,
       "spread_pct": null,
-      "prev_date": "2026-12-31",
-      "dod_buy_idr": 15000.0,
-      "dod_buy_pct": 0.61,
+      "prev_date": "2027-01-01",
+      "dod_buy_idr": 0.0,
+      "dod_buy_pct": 0.0,
       "dod_buyback_idr": null,
       "dod_buyback_pct": null
     }
@@ -659,7 +703,7 @@
       "status": "OK",
       "valid_count": 70,
       "quarantined_count": 0,
-      "latency_ms": 3487.29,
+      "latency_ms": 3242.06,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -667,9 +711,9 @@
     {
       "source_id": "galeri24",
       "status": "OK",
-      "valid_count": 112,
+      "valid_count": 111,
       "quarantined_count": 0,
-      "latency_ms": 1043.34,
+      "latency_ms": 2320.57,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -679,7 +723,7 @@
       "status": "OK",
       "valid_count": 20,
       "quarantined_count": 0,
-      "latency_ms": 1039.75,
+      "latency_ms": 750.08,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -689,7 +733,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3273.63,
+      "latency_ms": 3173.18,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
@@ -699,7 +743,7 @@
       "status": "OK",
       "valid_count": 44,
       "quarantined_count": 0,
-      "latency_ms": 3416.51,
+      "latency_ms": 3357.44,
       "fetch_strategy": "json_api",
       "error": null,
       "metadata": {}
@@ -709,7 +753,7 @@
       "status": "OK",
       "valid_count": 1,
       "quarantined_count": 0,
-      "latency_ms": 720.59,
+      "latency_ms": 674.56,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -719,7 +763,7 @@
       "status": "OK",
       "valid_count": 8,
       "quarantined_count": 0,
-      "latency_ms": 1196.77,
+      "latency_ms": 1039.59,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -729,7 +773,7 @@
       "status": "OK",
       "valid_count": 13,
       "quarantined_count": 0,
-      "latency_ms": 1820.92,
+      "latency_ms": 1663.12,
       "fetch_strategy": "html_semantic",
       "error": null,
       "metadata": {}
@@ -781,7 +825,7 @@
       "status": "FAILED",
       "valid_count": 0,
       "quarantined_count": 0,
-      "latency_ms": 3273.63,
+      "latency_ms": 3173.18,
       "fetch_strategy": "json_api",
       "error": "ConnectError: [Errno -2] Name or service not known",
       "metadata": {}
@@ -791,37 +835,37 @@
     {
       "source_id": "anekalogam",
       "granularity": "daily",
-      "row_count": 917,
+      "row_count": 930,
       "min_date": "2024-01-03",
-      "max_date": "2027-01-01"
+      "max_date": "2027-01-02"
     },
     {
       "source_id": "galeri24",
       "granularity": "daily",
-      "row_count": 1899,
+      "row_count": 2010,
       "min_date": "2026-12-16",
-      "max_date": "2027-01-01"
+      "max_date": "2027-01-02"
     },
     {
       "source_id": "hrtagold",
       "granularity": "daily",
-      "row_count": 340,
+      "row_count": 360,
       "min_date": "2026-12-16",
-      "max_date": "2027-01-01"
+      "max_date": "2027-01-02"
     },
     {
       "source_id": "indogold",
       "granularity": "daily",
-      "row_count": 748,
+      "row_count": 792,
       "min_date": "2026-12-16",
-      "max_date": "2027-01-01"
+      "max_date": "2027-01-02"
     },
     {
       "source_id": "lakuemas",
       "granularity": "daily",
-      "row_count": 43,
+      "row_count": 44,
       "min_date": "2026-11-16",
-      "max_date": "2027-01-01"
+      "max_date": "2027-01-02"
     },
     {
       "source_id": "lakuemas",
@@ -833,16 +877,16 @@
     {
       "source_id": "pegadaian",
       "granularity": "daily",
-      "row_count": 1543,
+      "row_count": 1613,
       "min_date": "2025-12-22",
-      "max_date": "2027-01-01"
+      "max_date": "2027-01-02"
     },
     {
       "source_id": "sampoernagold",
       "granularity": "daily",
-      "row_count": 1201,
+      "row_count": 1209,
       "min_date": "2024-01-16",
-      "max_date": "2027-01-01"
+      "max_date": "2027-01-02"
     },
     {
       "source_id": "treasury",
